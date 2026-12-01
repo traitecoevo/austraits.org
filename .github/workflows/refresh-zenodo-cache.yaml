@@ -90,7 +90,7 @@ jobs:
           set -euo pipefail
 
           # Only an OPEN PR counts: `gh pr view <branch>` also returns merged or closed ones.
-          open_pr=$(gh pr list --head "$UPDATE_BRANCH" --state open --json number --jq '.[0].number // empty')
+          open_pr=$(gh pr list --head "$UPDATE_BRANCH" --base "${{ github.event.repository.default_branch }}" --state open --json number --jq '.[0].number // empty')
           if [ -n "$open_pr" ]; then
             echo "Pull request #$open_pr already open for $UPDATE_BRANCH"
           else
