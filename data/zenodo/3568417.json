@@ -1,77 +1,43 @@
 {
-  "created": "2025-06-23T04:06:22.897003+00:00",
-  "modified": "2025-06-23T04:06:23.241588+00:00",
-  "id": 15718081,
+  "created": "2026-11-25T21:37:13.591353+00:00",
+  "modified": "2026-11-26T00:09:15.217816+00:00",
+  "id": 24543275,
   "conceptrecid": "3568417",
-  "doi": "10.5281/zenodo.15718081",
+  "doi": "10.5281/zenodo.24543275",
   "conceptdoi": "10.5281/zenodo.3568417",
-  "doi_url": "https://doi.org/10.5281/zenodo.15718081",
+  "doi_url": "https://doi.org/10.5281/zenodo.24543275",
   "metadata": {
     "title": "AusTraits: a curated plant trait database for the Australian flora",
-    "doi": "10.5281/zenodo.15718081",
-    "publication_date": "2025-06-20",
-    "description": "<p>AusTraits is a transformative database, containing measurements on the traits of Australia's plant taxa, standardised from hundreds of disconnected primary sources. So far, data have been assembled from &gt; 300 distinct sources, describing &gt; 500 plant traits and &gt; 34,000 taxa.</p>\n<p>To handle the harmonising of diverse data sources, we use a reproducible workflow to implement the various changes required for each source to reformat it suitable for incorporation in AusTraits. Such changes include restructuring datasets, renaming variables, changing variable units, changing taxon names. While this repository contains the harmonised data, the raw data and code used to build the resource are also available on the project's GitHub repository, <a href=\"https://github.com/traitecoevo/austraits.build/\">https://github.com/traitecoevo/austraits.build/</a>.</p>\n<p>Further information on the project is available at the project website <a href=\"https://austraits.org\">austraits.org</a>&nbsp;and in&nbsp;the associated publication (see below).</p>\n<p><strong>CONTRIBUTORS</strong></p>\n<p>The project is jointly led by Dr Daniel Falster (UNSW Sydney), Dr Rachael Gallagher (Western Sydney University), Dr Elizabeth Wenk (UNSW Sydney), and Dr Herv&eacute; Sauquet (Royal Botanic Gardens and Domain Trust Sydney), with input from &gt; 300 contributors from over &gt; 100 institutions (see full list above). The project was initiated by Dr Rachael Gallagher and Prof Ian Wright while at Macquarie University.</p>\n<p>We are grateful to the following institutions for contributing data Australian National Botanic Garden, Brisbane Rainforest Action and Information Network, Kew Botanic Gardens, National Herbarium of NSW, Northern Territory Herbarium, Queensland Herbarium, Western Australian Herbarium, South Australian Herbarium, State Herbarium of South Australia, Tasmanian Herbarium, Department of Environment&nbsp;Land&nbsp;Water and Planning&nbsp;Victoria and the Royal Botanic Gardens Victoria.</p>\n<p>AusTraits has been supported by investment from the Australian Research Data Commons (ARDC), via their \"Transformative data collections\" (https://doi.org/10.47486/TD044) and \"Data Partnerships\" (https://doi.org/10.47486/DP720, https://doi.org/10.47486/DP720A) programs; and grants from the Australian Research Council (FT160100113, DE170100208, FT100100910) and Macquarie University, The ARDC is enabled by National Collaborative Research Investment Strategy (NCRIS).</p>\n<p><strong>ACCESSING AND USE OF DATA</strong></p>\n<p>The compiled AusTraits database is released under an open source licence (CC-BY), enabling re-use by the community.</p>\n<p>A requirement of use is that users cite the AusTraits resource paper, which includes all contributors as co-authors:</p>\n<blockquote>\n<p>Falster, Gallagher et al (2021) <em>AusTraits, a curated plant trait database for the Australian flora</em>. Scientific Data 8: 254, <a href=\"https://doi.org/10.1038/s41597-021-01006-6\">https://doi.org/10.1038/s41597-021-01006-6</a></p>\n</blockquote>\n<p>In addition, we encourage users you to cite the original data sources, wherever possible.</p>\n<p>Note that under the license data may be redistributed, provided the attribution is maintained.</p>\n<p>The downloads below provide the data in two formats:</p>\n<ul>\n<li>austraits-X.X.X.zip: data in plain text format (.csv, .bib, .yml files). Suitable for anyone, including those using Python.</li>\n<li>austraits-X.X.X.rds: data as compressed R object. Suitable for users of R (see below).</li>\n<li>\n<div>austraits-X.X.X-flattened.rds: contains a flattened version of the dataset for direct loading in R; all data tables are joined into a wider format</div>\n</li>\n<li>\n<div>austraits-X.X.X-flattened.parquet: contains a flattened version of the dataset in parquet format; all data tables are joined into a wider format&nbsp;</div>\n</li>\n</ul>\n<p>For R users, access and manipulation of data is assisted with the <a href=\"http://github.com/traitecoevo/austraits\">austraits R package</a>. The package can both download data and provides examples and functions for running queries.<br><br><strong>STRUCTURE OF AUSTRAITS</strong></p>\n<p>The compiled AusTraits database contains a series of relational tables and files.&nbsp;These elements include all the data, contextual information submitted with each contributed datasets, database schema, and trait definitions.&nbsp;The file dictionary.html provides the same information in textual format. Similar information is available at <a href=\"https://traitecoevo.github.io/traits.build-book/\">https://traitecoevo.github.io/traits.build-book/</a>.</p>\n<p><strong>CONTRIBUTING</strong></p>\n<p>We envision AusTraits as an on-going collaborative community resource that:</p>\n<ol>\n<li>Increases our collective understanding the Australian flora;</li>\n<li>Facilitates accumulation and sharing of trait data;</li>\n<li>Builds a sense of community among contributors and users; and</li>\n<li>Aspires to fully transparent and reproducible research of the highest standard.</li>\n</ol>\n<p>As a community resource, we are very keen for people to contribute. Assembly of the database is managed on GitHub at <a href=\"https://github.com/traitecoevo/austraits.build/\">https://github.com/traitecoevo/austraits.build/</a>.</p>\n<p>Here are some of the ways you can contribute:</p>\n<p><strong>Reporting Errors</strong>: If you notice a possible error in AusTraits, please <a href=\"https://github.com/traitecoevo/austraits.build/issues\">post an issue on GitHub</a>.</p>\n<p><strong>Refining documentation:</strong> We welcome additions and edits that make using the existing data or adding new data easier for the community.</p>\n<p><strong>Contributing new data</strong>: We gladly accept new data contributions to AusTraits. See full instructions on how to contribute at <a href=\"https://github.com/traitecoevo/austraits.build/\">https://github.com/traitecoevo/austraits.build/</a>.</p>",
+    "doi": "10.5281/zenodo.24543275",
+    "publication_date": "2026-11-26",
+    "description": "<p>AusTraits is a transformative database, containing measurements on the traits of Australia's plant taxa, standardised from hundreds of disconnected primary sources. Version 8.0.0 assembles 503 datasets, which draw on 3,773 sources, into 2,450,777 records of 631 plant traits for 26,436 species.</p>\n<p>To handle the harmonising of diverse data sources, we use a reproducible workflow to implement the various changes required for each source to reformat it suitable for incorporation in AusTraits. Such changes include restructuring datasets, renaming variables, changing variable units, changing taxon names. While this record contains the harmonised data, the raw data and code used to build the resource are also available on the project's GitHub repository, <a href=\"https://github.com/traitecoevo/austraits.build/\">https://github.com/traitecoevo/austraits.build/</a>.</p>\n<p>Further information on the project is available at the project website <a href=\"https://austraits.org\">austraits.org</a> and in the associated publication (see below).</p>\n<p><strong>CONTRIBUTORS</strong></p>\n<p>The project is jointly led by Prof Daniel Falster (UNSW Sydney), Prof Rachael Gallagher (Western Sydney University), Dr Elizabeth Wenk (UNSW Sydney), and Dr Hervé Sauquet (Royal Botanic Gardens and Domain Trust Sydney), with data from 531 contributors at more than 100 institutions (see full list above). The project was initiated by Prof Rachael Gallagher and Prof Ian Wright while at Macquarie University.</p>\n<p>The contributors listed above are the current project team, the advisory board (listed as &quot;Other&quot;, as Zenodo has no role for advisors), and everyone whose data are in this release. Many others helped build AusTraits in earlier years, as project members, advisors and contributors. They are credited on the earlier versions of this record and on the <a href=\"https://austraits.org/team/team-partners.html\">AusTraits team page</a>, and we thank them all.</p>\n<p>We are grateful to the following institutions for contributing data: the Council of Heads of Australasian Herbaria (CHAH; Australasian Virtual Herbarium); the Australian Government Department of Climate Change, Energy, the Environment and Water (DCCEEW), including the Australian Biological Resources Study; the Australian National Botanic Gardens and the Centre for Australian National Biodiversity Research; the National Herbarium of New South Wales (Botanic Gardens of Sydney); the Northern Territory Herbarium; the Queensland Herbarium; the State Herbarium of South Australia; the Tasmanian Herbarium; the Western Australian Herbarium; the Royal Botanic Gardens Victoria and the Victorian Department of Environment, Land, Water and Planning; the Royal Botanic Gardens, Kew; and the Brisbane Rainforest Action and Information Network.</p>\n<p>AusTraits has been supported by investment from the Australian Research Data Commons (ARDC), via their &quot;Transformative data collections&quot; (https://doi.org/10.47486/TD044) and &quot;Data Partnerships&quot; (https://doi.org/10.47486/DP720, https://doi.org/10.47486/DP720A) programs; and grants from the Australian Research Council (FT160100113, DE170100208, FT100100910) and Macquarie University. The ARDC is enabled by National Collaborative Research Investment Strategy (NCRIS).</p>\n<p><strong>ACCESSING AND USE OF DATA</strong></p>\n<p>The compiled AusTraits database is released under an open licence (CC-BY 4.0), enabling re-use by the community. Individual datasets remain the copyright of their contributors and are included in AusTraits under CC-BY 4.0.</p>\n<p>A requirement of use is that users cite the AusTraits resource paper, which includes all contributors as co-authors:</p>\n<blockquote>\n<p>Falster, Gallagher et al (2021) <em>AusTraits, a curated plant trait database for the Australian flora</em>. Scientific Data 8: 254, <a href=\"https://doi.org/10.1038/s41597-021-01006-6\">https://doi.org/10.1038/s41597-021-01006-6</a></p>\n</blockquote>\n<p>In addition, we encourage users to cite the original data sources, wherever possible.</p>\n<p>Note that under the license data may be redistributed, provided the attribution is maintained.</p>\n<p>AusTraits is available in two forms, each in several formats: the full database, with every record and its context, and the observed means, one value per taxon and trait.</p>\n<p>The full database:</p>\n<ul>\n<li>austraits-8.0.0.zip: data in plain text format (.csv, .bib, .yml files). Suitable for anyone, including those using Python.</li>\n<li>austraits-8.0.0.rds: data as compressed R object. Suitable for users of R (see below).</li>\n<li>austraits-8.0.0-flattened.rds: contains a flattened version of the dataset for direct loading in R; all data tables are joined into a wider format</li>\n<li>austraits-8.0.0-flattened.parquet: contains a flattened version of the dataset in parquet format; all data tables are joined into a wider format</li>\n</ul>\n<p>The observed means (the mean, or for categorical traits the most frequent value, of each trait for each taxon, computed from the records):</p>\n<ul>\n<li>austraits-8.0.0-observed-means.csv.gz: in plain text format (gzipped .csv)</li>\n<li>austraits-8.0.0-observed-means.rds: as compressed R object</li>\n<li>austraits-8.0.0-observed-means.parquet: in parquet format</li>\n<li>austraits-8.0.0-observed-means-dictionary.csv: describes their columns</li>\n</ul>\n<p>For R users, either the <a href=\"https://github.com/traitecoevo/traits.use\">traits.use</a> package or the <a href=\"https://traitecoevo.github.io/austraits/\">austraits R package</a> can be used to download AusTraits releases and to load and query the data.</p>\n<p><strong>OTHER WAYS TO ACCESS AUSTRAITS</strong></p>\n<p>This record holds the full releases. The same data can also be reached in other ways (see <a href=\"https://austraits.org/#access\">https://austraits.org/#access</a>):</p>\n<ul>\n<li>the <a href=\"https://austraits.org/portal\">AusTraits data portal</a>, to browse, filter and download data in the browser, without code;</li>\n<li><a href=\"https://traitecoevo.github.io/traits.build-book/content/AusTraits_tutorial.html\">tutorials</a> with worked examples of exploring and analysing the data;</li>\n<li>taxon-level trait summaries on species pages of the <a href=\"https://www.ala.org.au\">Atlas of Living Australia</a>.</li>\n</ul>\n<p><strong>STRUCTURE OF AUSTRAITS</strong></p>\n<p>The compiled AusTraits database contains a series of relational tables and files. These elements include all the data, contextual information submitted with each contributed datasets, database schema, and trait definitions. The flattened files (austraits-8.0.0-flattened.rds and .parquet) hold the same data as a single table, with all the tables joined onto each trait record. The file dictionary.html provides the same information in textual format. Similar information is available at <a href=\"https://traitecoevo.github.io/traits.build-book/\">https://traitecoevo.github.io/traits.build-book/</a>.</p>\n<p><strong>CONTRIBUTING</strong></p>\n<p>We envision AusTraits as an on-going collaborative community resource that:</p>\n<ol>\n<li>Increases our collective understanding of the Australian flora;</li>\n<li>Facilitates accumulation and sharing of trait data;</li>\n<li>Builds a sense of community among contributors and users; and</li>\n<li>Aspires to fully transparent and reproducible research of the highest standard.</li>\n</ol>\n<p>As a community resource, we are very keen for people to contribute. Assembly of the database is managed on GitHub at <a href=\"https://github.com/traitecoevo/austraits.build/\">https://github.com/traitecoevo/austraits.build/</a>.</p>\n<p>Here are some of the ways you can contribute:</p>\n<ul>\n<li><strong>Using and citing the data</strong>: Use AusTraits in your research and cite it (see above), along with the original data sources.</li>\n<li><strong>Reporting errors</strong>: If you notice a possible error in AusTraits, please <a href=\"https://github.com/traitecoevo/austraits.build/issues\">post an issue on GitHub</a>.</li>\n<li><strong>Refining documentation</strong>: We welcome additions and edits that make using the existing data or adding new data easier for the community.</li>\n<li><strong>Contributing new data</strong>: We gladly accept new data contributions to AusTraits. See full instructions on how to contribute at <a href=\"https://github.com/traitecoevo/austraits.build/\">https://github.com/traitecoevo/austraits.build/</a>.</li>\n</ul>",
     "access_right": "open",
     "creators": [
       {
+        "name": "Wenk, Elizabeth",
+        "affiliation": "Evolution & Ecology Research Centre, UNSW Sydney, Australia",
+        "orcid": "0000-0001-5640-5910"
+      },
+      {
         "name": "Falster, Daniel",
-        "affiliation": "University of New South Wales",
+        "affiliation": "Evolution & Ecology Research Centre, UNSW Sydney, Australia",
         "orcid": "0000-0002-9814-092X"
       },
       {
         "name": "Gallagher, Rachael",
-        "affiliation": "Western Sydney University",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
         "orcid": "0000-0002-4680-8115"
       },
       {
-        "name": "Wenk, Elizabeth",
-        "affiliation": "University of New South Wales",
-        "orcid": "0000-0001-5640-5910"
-      },
-      {
         "name": "Sauquet, Hervé",
-        "affiliation": "National Herbarium of New South Wales, Royal Botanic Gardens and Domain Trust Sydney",
+        "affiliation": "National Herbarium of New South Wales, Royal Botanic Gardens and Domain Trust Sydney, Australia",
         "orcid": "0000-0001-8305-3236"
       }
     ],
     "contributors": [
       {
-        "name": "Wright, Ian J.",
-        "affiliation": "Macquarie University",
-        "type": "ProjectMember",
-        "orcid": "0000-0001-8338-9143"
-      },
-      {
-        "name": "Indiarto, Dony",
-        "affiliation": "University of New South Wales",
-        "type": "ProjectMember",
-        "orcid": "0000-0001-9546-8201"
-      },
-      {
-        "name": "Andrew, Sam",
-        "affiliation": "CSIRO",
-        "type": "ProjectMember",
-        "orcid": "0000-0003-4589-2746"
-      },
-      {
-        "name": "Baxter, Caitlan",
-        "affiliation": "University of New South Wales",
-        "type": "ProjectMember"
-      },
-      {
-        "name": "Lawson, James",
-        "affiliation": "NSW Department of Primary Industries",
-        "type": "ProjectMember",
-        "orcid": "0000-0001-7983-4443"
-      },
-      {
-        "name": "Allen, Stuart",
-        "affiliation": "Macquarie University",
-        "type": "ProjectMember"
-      },
-      {
         "name": "Fuchs, Anne",
-        "affiliation": "Centre for Australian National Biodiversity Research",
+        "affiliation": "Australian Government Department of Climate Change, Energy, the Environment and Water",
         "type": "ProjectMember",
         "orcid": "0000-0001-5737-8803"
       },
@@ -87,22 +53,130 @@
         "orcid": "0000-0002-2760-3974"
       },
       {
-        "name": "Adams, Mark A",
-        "affiliation": "Swinburne University of Technology",
+        "name": "Coleman, David",
+        "affiliation": "Evolution & Ecology Research Centre, UNSW Sydney, Australia",
+        "type": "ProjectMember",
+        "orcid": "0000-0002-1773-6597"
+      },
+      {
+        "name": "Yang, Sophie",
+        "affiliation": "Evolution & Ecology Research Centre, UNSW Sydney, Australia",
+        "type": "ProjectMember",
+        "orcid": "0000-0001-7328-345X"
+      },
+      {
+        "name": "Barrett, Russell",
+        "affiliation": "National Herbarium of New South Wales, Royal Botanic Gardens and Domain Trust Sydney",
+        "type": "ProjectMember",
+        "orcid": "0000-0003-0360-8321"
+      },
+      {
+        "name": "Garg, Pushkal",
+        "affiliation": "UNSW Sydney, Australia",
+        "type": "ProjectMember",
+        "orcid": "0009-0002-0179-2946"
+      },
+      {
+        "name": "Wenk, Elizabeth",
+        "affiliation": "Evolution & Ecology Research Centre, UNSW Sydney, Australia",
+        "type": "DataManager",
+        "orcid": "0000-0001-5640-5910"
+      },
+      {
+        "name": "Crayn, Darren",
+        "affiliation": "James Cook University",
+        "type": "Other",
+        "orcid": "0000-0001-6614-4216"
+      },
+      {
+        "name": "Gosper, Carl",
+        "affiliation": "Department of Biodiversity, Conservation and Attractions, Western Australia",
+        "type": "Other",
+        "orcid": "0000-0002-0962-5117"
+      },
+      {
+        "name": "Guja, Lydia",
+        "affiliation": "Australian National Botanic Gardens",
+        "type": "Other",
+        "orcid": "0000-0001-5945-438X"
+      },
+      {
+        "name": "Jordan, Gregory",
+        "affiliation": "University of Tasmania",
+        "type": "Other",
+        "orcid": "0000-0002-6033-2766"
+      },
+      {
+        "name": "Kearney, Michael",
+        "affiliation": "University of Melbourne",
+        "type": "Other",
+        "orcid": "0000-0002-3349-8744"
+      },
+      {
+        "name": "McPherson, Hannah",
+        "affiliation": "National Herbarium of New South Wales, Royal Botanic Gardens and Domain Trust Sydney",
+        "type": "Other",
+        "orcid": "0000-0003-0254-4573"
+      },
+      {
+        "name": "Nicotra, Adrienne",
+        "affiliation": "The Australian National University",
+        "type": "Other",
+        "orcid": "0000-0001-6578-369X"
+      },
+      {
+        "name": "Offord, Catherine A.",
+        "affiliation": "Australian PlantBank, Australian Botanic Garden Mount Annan",
+        "type": "Other",
+        "orcid": "0000-0002-9553-6590"
+      },
+      {
+        "name": "Ooi, Mark",
+        "affiliation": "UNSW Sydney",
+        "type": "Other",
+        "orcid": "0000-0002-3046-0417"
+      },
+      {
+        "name": "Rumpff, Libby",
+        "affiliation": "Australian Government Department of Climate Change, Energy, the Environment and Water",
+        "type": "Other",
+        "orcid": "0000-0001-9400-8086"
+      },
+      {
+        "name": "Vesk, Peter",
+        "affiliation": "University of Melbourne",
+        "type": "Other",
+        "orcid": "0000-0003-2008-7062"
+      },
+      {
+        "name": "Wright, Ian J.",
+        "affiliation": "Western Sydney University",
+        "type": "Other",
+        "orcid": "0000-0001-8338-9143"
+      },
+      {
+        "name": "Adams, Mark",
+        "affiliation": "Swinburne University of Technology, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-8154-0097"
       },
       {
         "name": "Ahrens, Collin W.",
-        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-0614-9928"
       },
       {
         "name": "Alfonzetti, Matthew",
-        "affiliation": "Macquarie University",
+        "affiliation": "Department of Biological Sciences, Macquarie University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-0064-6368"
+      },
+      {
+        "name": "Allen, Natalie",
+        "affiliation": "Centre for Ecosystem Science, School of Biological, Earth, and Environmental Sciences, UNSW Sydney, Australia",
+        "type": "DataCollector",
+        "orcid": "0009-0002-4019-7648"
       },
       {
         "name": "Amini, Sophia",
@@ -110,70 +184,168 @@
         "type": "DataCollector"
       },
       {
+        "name": "Anderegg, Leander D. L.",
+        "affiliation": "Department of Ecology, Evolution and Marine Biology, University of California, Santa Barbara, USA",
+        "type": "DataCollector",
+        "orcid": "0000-0002-5144-7254"
+      },
+      {
+        "name": "Andres, Samantha",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-5477-6611"
+      },
+      {
+        "name": "Andrew, Samuel",
+        "affiliation": "CSIRO Land and Water, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-4589-2746"
+      },
+      {
         "name": "Angevin, Tara",
-        "affiliation": "La Trobe University",
+        "affiliation": "La Trobe University, Australia",
         "type": "DataCollector"
       },
       {
-        "name": "Apgaua, Deborah M.G.",
-        "affiliation": "Centre for Rainforest Studies, School for Field Studies, Yungaburra, Queensland",
+        "name": "Apgaua, Deborah",
+        "affiliation": "Centre for Rainforest Studies, School for Field Studies, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-6303-6989"
       },
       {
         "name": "Arndt, Stefan",
-        "affiliation": "University of Melbourne",
+        "affiliation": "University of Melbourne, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-7086-9375"
       },
       {
+        "name": "Arnold, Pieter",
+        "affiliation": "The Australian National University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-6158-7752"
+      },
+      {
         "name": "Ash, Julian",
-        "affiliation": "The Australian National University",
+        "affiliation": "The Australian National University, Australia",
         "type": "DataCollector"
       },
       {
-        "name": "Atkin, Owen K.",
-        "affiliation": "The Australian National University",
+        "name": "Atkin, Owen",
+        "affiliation": "The Australian National University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-1041-5202"
       },
       {
         "name": "Atkinson, Joe",
-        "affiliation": "University of New South Wales",
+        "affiliation": "Evolution & Ecology Research Centre, School of Biological, Earth, and Environmental Sciences, UNSW Sydney, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-9232-4421"
       },
       {
+        "name": "Atwell, Brian",
+        "affiliation": "Department of Biological Sciences, Macquarie University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-0466-1688"
+      },
+      {
         "name": "Auld, Tony",
-        "affiliation": "NSW Department of Planning Industry and Environment",
+        "affiliation": "NSW Department of Planning Industry and Environment, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-8766-2829"
       },
       {
         "name": "Baker, Andrew",
-        "affiliation": "Southern Cross University",
+        "affiliation": "Southern Cross University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-0658-3767"
       },
       {
+        "name": "Ball, Marilyn",
+        "affiliation": "The Australian National University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-9170-940X"
+      },
+      {
+        "name": "Ball, Zoe",
+        "affiliation": "Evolution & Ecology Research Centre, School of Biological, Earth, and Environmental Sciences, UNSW Sydney, Australia",
+        "type": "DataCollector",
+        "orcid": "0009-0000-2429-7695"
+      },
+      {
         "name": "Balthazar, Maria von",
-        "affiliation": "University of Vienna",
-        "type": "DataCollector"
+        "affiliation": "Department of Botany and Biodiversity Research, University of Vienna, Austria",
+        "type": "DataCollector",
+        "orcid": "0000-0001-7436-3582"
+      },
+      {
+        "name": "Barrett, Russell",
+        "affiliation": "National Herbarium of New South Wales, Australian Institute of Botanical Science, Royal Botanic Gardens and Domain Trust, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-0360-8321"
+      },
+      {
+        "name": "Barrett, Sarah",
+        "affiliation": "Department of Biodiversity, Conservation and Attractions, WA, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-2790-992X"
       },
       {
         "name": "Bean, Anthony",
-        "affiliation": "Queensland Herbarium",
+        "affiliation": "Queensland Herbarium, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-5697-1664"
+      },
+      {
+        "name": "Bebawi, Faiz",
+        "affiliation": "Tropical Weeds Research Centre, Queensland, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-3935-3888"
+      },
+      {
+        "name": "Bell, David T.",
+        "affiliation": "Department of Botany, University of Western Australia, Australia",
         "type": "DataCollector"
       },
       {
-        "name": "Blackman, Chris J.",
-        "affiliation": "University of Tasmania",
+        "name": "Bendall, Eli",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-9120-3457"
+      },
+      {
+        "name": "Benwell, Andrew",
+        "affiliation": "Ecos Environmental Pty Ltd, Australia",
+        "type": "DataCollector",
+        "orcid": "0009-0001-6386-1110"
+      },
+      {
+        "name": "Bignell, C. M.",
+        "affiliation": "Department of Chemistry, The University of Adelaide, Australia",
         "type": "DataCollector"
+      },
+      {
+        "name": "Blackman, Chris",
+        "affiliation": "University of Tasmania, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-7057-956X"
       },
       {
         "name": "Bloomfield, Keith",
-        "affiliation": "Imperial College",
-        "type": "DataCollector"
+        "affiliation": "Imperial College, London, United Kingdom",
+        "type": "DataCollector",
+        "orcid": "0000-0002-6492-4507"
+      },
+      {
+        "name": "Boer, Matthias M.",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-6362-4572"
+      },
+      {
+        "name": "Bond, Suzi",
+        "affiliation": "Fenner School of Environment and Society, The Australian National University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-7722-1456"
       },
       {
         "name": "Boreham, Tara",
@@ -181,20 +353,30 @@
         "type": "DataCollector"
       },
       {
-        "name": "Bowman, David M. J. S.",
-        "affiliation": "University of Tasmania",
+        "name": "Bourne, Aimee E.",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Bowman, David",
+        "affiliation": "University of Tasmania, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-8075-124X"
       },
       {
+        "name": "Bradshaw, Holly",
+        "affiliation": "University of South Australia, Australia",
+        "type": "DataCollector"
+      },
+      {
         "name": "Bradstock, Ross",
-        "affiliation": "University of Wollongong",
+        "affiliation": "University of Wollongong, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-6904-2394"
       },
       {
         "name": "Bragg, Jason",
-        "affiliation": "Australian Institute of Botanical Science, Royal Botanic Gardens and Domain Trust",
+        "affiliation": "Research Centre for Ecosystem Resilience, Australian Institute of Botanical Science, Royal Botanic Gardens and Domain Trust, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-7621-7295"
       },
@@ -206,7 +388,19 @@
       {
         "name": "Briggs, Amber",
         "affiliation": null,
+        "type": "DataCollector",
+        "orcid": "0000-0001-5933-1064"
+      },
+      {
+        "name": "Britton, Delny L.",
+        "affiliation": "University of New England, Australia",
         "type": "DataCollector"
+      },
+      {
+        "name": "Britton, Travis",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-1202-116X"
       },
       {
         "name": "Brock, John",
@@ -214,58 +408,102 @@
         "type": "DataCollector"
       },
       {
-        "name": "Brodribb, Timothy J.",
-        "affiliation": "University of Tasmania",
+        "name": "Brodribb, Timothy",
+        "affiliation": "University of Tasmania, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-4964-6107"
       },
       {
+        "name": "Brown, Alison",
+        "affiliation": "School of Biological Sciences, The University of Queensland, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Brown, E.M.",
+        "affiliation": null,
+        "type": "DataCollector"
+      },
+      {
+        "name": "Bryant, Callum",
+        "affiliation": "The Australian National University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-8035-9157"
+      },
+      {
         "name": "Buckton, Genevieve",
-        "affiliation": "James Cook University",
+        "affiliation": "James Cook University, Australia",
         "type": "DataCollector"
       },
       {
         "name": "Burrows, Geoff",
-        "affiliation": "Charles Sturt University",
+        "affiliation": "Charles Sturt University, Australia",
         "type": "DataCollector"
       },
       {
+        "name": "Burrows, Neil",
+        "affiliation": "Biodiversity and Conservation Science, Department of Biodiversity, Conservation and Attractions, WA, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-8689-564X"
+      },
+      {
         "name": "Butler, Don",
-        "affiliation": "Macquarie University",
+        "affiliation": "Department of Biological Sciences, Macquarie University, Australia",
         "type": "DataCollector"
       },
       {
         "name": "Caldwell, Elizabeth",
-        "affiliation": "Monash University",
+        "affiliation": "School of Biological Sciences, Monash University, Australia",
         "type": "DataCollector"
       },
       {
         "name": "Camac, James",
-        "affiliation": "The University of Melbourne",
+        "affiliation": "Centre of Excellence for Biosecurity Risk Analysis, University of Melbourne, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-4785-0742"
       },
       {
+        "name": "Campbell, Monica",
+        "affiliation": null,
+        "type": "DataCollector"
+      },
+      {
+        "name": "Canham, Caroline",
+        "affiliation": "University of Western Australia, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-4196-9240"
+      },
+      {
+        "name": "Carey, Amanda",
+        "affiliation": "Environment ACT, Australia",
+        "type": "DataCollector"
+      },
+      {
         "name": "Carpenter, Raymond",
-        "affiliation": "University of Adelaide",
+        "affiliation": "The University of Adelaide, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-7129-2870"
       },
       {
         "name": "Catford, Jane A.",
-        "affiliation": "King's College London",
+        "affiliation": "King's College London, London, United Kingdom",
         "type": "DataCollector",
         "orcid": "0000-0003-0582-5960"
       },
       {
-        "name": "Cawthray, Gregory R.",
-        "affiliation": "University of Western Australia",
+        "name": "Cathcart-Van Weeren, Ella",
+        "affiliation": "School of Biological Sciences, The University of Queensland, Australia",
+        "type": "DataCollector",
+        "orcid": "0009-0004-2209-114X"
+      },
+      {
+        "name": "Cawthray, Gregory",
+        "affiliation": "University of Western Australia, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-1150-6675"
       },
       {
-        "name": "Cernusak, Lucas A.",
-        "affiliation": "James Cook University",
+        "name": "Cernusak, Lucas",
+        "affiliation": "College of Science and Engineering, James Cook University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-7575-5526"
       },
@@ -276,46 +514,58 @@
         "orcid": "0000-0002-0905-6823"
       },
       {
-        "name": "Chapman, Alex R.",
-        "affiliation": "Western Australian Herbarium",
+        "name": "Chapman, Alex",
+        "affiliation": "Western Australian Herbarium, Keiran McNamara Conservation Science Centre, Department of Biodiversity, Conservation and Attractions, Western Australia, Australia",
         "type": "DataCollector"
       },
       {
         "name": "Cheal, David",
-        "affiliation": "Federation University",
-        "type": "DataCollector"
+        "affiliation": "Centre for Environmental Management, School of Health & Life Sciences, Federation University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-8065-0254"
       },
       {
         "name": "Cheesman, Alexander W.",
-        "affiliation": "James Cook University",
+        "affiliation": "College of Science and Engineering, James Cook University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-3931-5766"
       },
       {
+        "name": "Chehida, Yacine Ben",
+        "affiliation": null,
+        "type": "DataCollector"
+      },
+      {
         "name": "Chen, Si-Chong",
-        "affiliation": "Royal Botanic Gardens, Kew",
+        "affiliation": "Royal Botanic Gardens, Kew, United Kingdom",
         "type": "DataCollector",
         "orcid": "0000-0002-6855-2595"
       },
       {
         "name": "Chinnock, Robert",
-        "affiliation": "State Herbarium of South Australia",
+        "affiliation": "State Herbarium of South Australia, Botanic Gardens and State Herbarium, Australia",
         "type": "DataCollector"
       },
       {
+        "name": "Chithrarachchige, Dinithi",
+        "affiliation": "School of Biological Sciences, Monash University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-7755-4402"
+      },
+      {
         "name": "Choat, Brendan",
-        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-9105-640X"
       },
       {
         "name": "Clarke, Peter",
-        "affiliation": "University of New England",
+        "affiliation": "University of New England, Australia",
         "type": "DataCollector"
       },
       {
         "name": "Clayton, Derek",
-        "affiliation": "Royal Botanic Gardens, Kew",
+        "affiliation": "Royal Botanic Gardens, Kew, United Kingdom",
         "type": "DataCollector"
       },
       {
@@ -325,19 +575,31 @@
       },
       {
         "name": "Clifford, Harold Trevor",
-        "affiliation": "The University of Queensland",
+        "affiliation": "The University of Queensland, Australia",
         "type": "DataCollector"
       },
       {
         "name": "Clinton, Brook",
-        "affiliation": "Centre for Australian National Biodiversity Research",
+        "affiliation": "Centre for Australian National Biodiversity Research (a joint venture between Parks Australia and CSIRO), Australia",
         "type": "DataCollector"
       },
       {
-        "name": "Clode, Peta L.",
-        "affiliation": "University of Western Australia",
+        "name": "Clode, Peta",
+        "affiliation": "University of Western Australia, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-5188-4737"
+      },
+      {
+        "name": "Coates, Joshua",
+        "affiliation": "Fenner School of Environment and Society, The Australian National University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-2017-3139"
+      },
+      {
+        "name": "Cochrane, Anne",
+        "affiliation": "Biodiversity and Conservation Science, Department of Biodiversity, Conservation and Attractions, WA, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-5002-368X"
       },
       {
         "name": "Cochrane, Michelle",
@@ -345,9 +607,21 @@
         "type": "DataCollector"
       },
       {
+        "name": "Coleman, David",
+        "affiliation": "Evolution & Ecology Research Centre, School of Biological, Earth, and Environmental Sciences, UNSW Sydney, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-1773-6597"
+      },
+      {
         "name": "Coleman, Helen",
-        "affiliation": "Western Australian Herbarium",
+        "affiliation": "Western Australian Herbarium, Keiran McNamara Conservation Science Centre, Department of Biodiversity, Conservation and Attractions, Western Australia, Australia",
         "type": "DataCollector"
+      },
+      {
+        "name": "Collette, Justin",
+        "affiliation": "Australian PlantBank, Australian Institute of Botanical Science, Australian Botanic Garden Mount Annan, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-4618-2677"
       },
       {
         "name": "Collins, Bronwyn",
@@ -360,69 +634,114 @@
         "type": "DataCollector"
       },
       {
+        "name": "Cook, Garry",
+        "affiliation": "Cooperative Research Centre for Sustainable Management of Tropical Savannas, CSIRO Tropical Ecosystems Research Centre, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Cooke, Julia",
+        "affiliation": "The Open University, Milton Keynes, United Kingdom",
+        "type": "DataCollector",
+        "orcid": "0000-0002-3178-0674"
+      },
+      {
         "name": "Cooper, Wendy",
-        "affiliation": null,
+        "affiliation": "consultant",
         "type": "DataCollector"
       },
       {
         "name": "Cooper, William",
-        "affiliation": null,
+        "affiliation": "consultant",
         "type": "DataCollector"
       },
       {
-        "name": "Cornwell, William K.",
-        "affiliation": "University of New South Wales",
+        "name": "Cornwell, William",
+        "affiliation": "Evolution & Ecology Research Centre, School of Biological, Earth, and Environmental Sciences, UNSW Sydney, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-4080-4073"
       },
       {
         "name": "Cosgrove, Meredith",
-        "affiliation": "The Australian National University",
+        "affiliation": "The Australian National University, Australia",
         "type": "DataCollector"
       },
       {
         "name": "Cowie, Ian",
-        "affiliation": "Northern Territory Herbarium",
+        "affiliation": "Northern Territory Herbarium, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-5295-9596"
+      },
+      {
+        "name": "Cowling, R. M.",
+        "affiliation": "Western Australian Institute of Technology, Australia",
         "type": "DataCollector"
       },
       {
         "name": "Craven, Lyn",
-        "affiliation": "Australian National Herbarium",
+        "affiliation": "Australian National Herbarium, Australia",
         "type": "DataCollector"
       },
       {
+        "name": "Crawford, Andrew",
+        "affiliation": "Western Australian Seed Centre, Department of Biodiversity, Conservation and Attractions, WA, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-9902-9940"
+      },
+      {
+        "name": "Creek, Danielle",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-8242-2359"
+      },
+      {
         "name": "Crisp, Michael",
-        "affiliation": "The Australian National University",
+        "affiliation": "The Australian National University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-8255-6349"
       },
       {
         "name": "Cross, Erika",
-        "affiliation": "Charles Sturt University",
+        "affiliation": "Charles Sturt University, Australia",
         "type": "DataCollector"
       },
       {
-        "name": "Crous, Kristine Y.",
-        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University",
+        "name": "Crous, Kristine",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-9478-7593"
       },
       {
+        "name": "Crowley, G.",
+        "affiliation": null,
+        "type": "DataCollector"
+      },
+      {
         "name": "Cunningham, Saul",
-        "affiliation": "The Australian National University",
+        "affiliation": "Fenner School of Environment and Society, The Australian National University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-0703-6893"
       },
       {
         "name": "Curran, Timothy",
-        "affiliation": "Lincoln University",
+        "affiliation": "Lincoln University, New Zealand",
         "type": "DataCollector",
         "orcid": "0000-0001-8817-4360"
       },
       {
         "name": "Curtis, Ellen",
-        "affiliation": "University of Technology Sydney",
+        "affiliation": "University of Technology Sydney, Australia",
         "type": "DataCollector"
+      },
+      {
+        "name": "Dadswell, H. E.",
+        "affiliation": "Division of Forest Products, CSIRO, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Dalrymple, Rhiannon L.",
+        "affiliation": "Evolution & Ecology Research Centre, School of Biological, Earth, and Environmental Sciences, UNSW Sydney, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-2660-1424"
       },
       {
         "name": "Davidson, Ian",
@@ -430,74 +749,160 @@
         "type": "DataCollector"
       },
       {
-        "name": "Daws, Matthew I.",
-        "affiliation": "Environment Department, Alcoa of Australia",
+        "name": "Davila, Yvonne",
+        "affiliation": "University of Technology Sydney, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-5144-5742"
+      },
+      {
+        "name": "Davis, Belinda",
+        "affiliation": "Biodiversity and Conservation Science, Department of Biodiversity, Conservation and Attractions, WA, Australia",
+        "type": "DataCollector",
+        "orcid": "0009-0009-0128-0028"
+      },
+      {
+        "name": "Daws, Matthew",
+        "affiliation": "Environment Department, Alcoa of Australia, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-9120-4724"
       },
       {
-        "name": "de Salas, Miguel",
-        "affiliation": "Tasmanian Herbarium",
+        "name": "de Campos, Mariana",
+        "affiliation": "School of Plant Biology, University of Western Australia, Australia",
         "type": "DataCollector"
       },
       {
+        "name": "de Salas, Miguel",
+        "affiliation": "Tasmanian Herbarium, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-7148-639X"
+      },
+      {
         "name": "de Tombeur, Félix",
-        "affiliation": "University of Liege",
+        "affiliation": "TERRA Teaching and Research Centre, Gembloux Agro-Bio Tech, University of Liege, Gembloux, Belgium",
         "type": "DataCollector",
         "orcid": "0000-0002-6012-8458"
       },
       {
         "name": "DeGabriel, Jane L.",
-        "affiliation": "James Cook University",
+        "affiliation": "School of Marine and Tropical Biology, James Cook University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-1245-5291"
       },
       {
-        "name": "Denton, Matthew D.",
-        "affiliation": "University of Adelaide",
+        "name": "Demuth, Ross",
+        "affiliation": "Brisbane Botanic Gardens Mt Coot-tha, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Denton, Matthew",
+        "affiliation": "School of Agriculture, Food and Wine, The University of Adelaide, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-2804-0384"
       },
       {
+        "name": "Desmond, Bradley",
+        "affiliation": "Australian Seed Bank Partnership, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Dilly, Megan",
+        "affiliation": "Department of Biodiversity, Conservation and Attractions, WA, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Doherty, Michael",
+        "affiliation": "Eucryphia Botanical Consulting, Australia",
+        "type": "DataCollector"
+      },
+      {
         "name": "Dong, Ning",
-        "affiliation": "Macquarie University",
+        "affiliation": "Department of Biological Sciences, Macquarie University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-0793-8854"
       },
       {
+        "name": "Dorey, James B.",
+        "affiliation": "University of Wollongong, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-2721-3842"
+      },
+      {
+        "name": "Doyle, Chantelle",
+        "affiliation": "Centre for Ecosystem Science, School of Biological, Earth, and Environmental Sciences, UNSW Sydney, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-5102-3710"
+      },
+      {
+        "name": "Drake, Paul",
+        "affiliation": "University of Western Australia, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-1329-180X"
+      },
+      {
+        "name": "Draper, Jenna",
+        "affiliation": "School of Biological Sciences, The University of Adelaide, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-6262-2820"
+      },
+      {
+        "name": "Drew-Smythe, Jessi J.",
+        "affiliation": "School of Life Sciences, University of Technology Sydney, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-2884-6548"
+      },
+      {
         "name": "Du, Pengzhen",
-        "affiliation": "Lanzhou University",
-        "type": "DataCollector"
+        "affiliation": "Lanzhou University, China",
+        "type": "DataCollector",
+        "orcid": "0000-0002-5774-5711"
       },
       {
         "name": "Duan, Honglang",
-        "affiliation": "Guizhou University",
+        "affiliation": "Institute for Forest Resources & Environment of Guizhou. Guizhou University, Guiyang, China",
         "type": "DataCollector",
         "orcid": "0000-0003-3761-6936"
       },
       {
-        "name": "Duncan, David H.",
-        "affiliation": "University of Melbourne",
+        "name": "Duff, Gordon",
+        "affiliation": "Cooperative Research Centre for Tropical Savannas, Northern Territory University, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Dun, Lily",
+        "affiliation": "Evolution & Ecology Research Centre, School of Biological, Earth, and Environmental Sciences, UNSW Sydney, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-0712-5143"
+      },
+      {
+        "name": "Duncan, David",
+        "affiliation": "University of Melbourne, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-4411-8214"
       },
       {
         "name": "Duncan, Richard P.",
-        "affiliation": "University of Canberra",
+        "affiliation": "Institute for Applied Ecology, University of Canberra, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-2295-449X"
       },
       {
         "name": "Duretto, Marco",
-        "affiliation": "Royal Botanic Gardens and Domain Trust, Sydney",
+        "affiliation": "National Herbarium of New South Wales, Australian Institute of Botanical Science, Royal Botanic Gardens and Domain Trust, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-1013-4291"
       },
       {
         "name": "Dwyer, John M.",
-        "affiliation": "The University of Queensland",
+        "affiliation": "School of Biological Sciences, The University of Queensland, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-7389-5528"
+      },
+      {
+        "name": "Eakin-Busher, Emily",
+        "affiliation": "Murdoch University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-8408-2055"
       },
       {
         "name": "Eamus, Derek",
@@ -507,8 +912,9 @@
       },
       {
         "name": "Edwards, Cheryl",
-        "affiliation": "Melbourne Water",
-        "type": "DataCollector"
+        "affiliation": "Melbourne Water, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-3275-1020"
       },
       {
         "name": "Egan, Judy",
@@ -516,22 +922,51 @@
         "type": "DataCollector"
       },
       {
+        "name": "Elliott, Carole",
+        "affiliation": "Biodiversity and Conservation Science, Department of Biodiversity, Conservation and Attractions, WA, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-1744-4911"
+      },
+      {
+        "name": "Ellsworth, David S.",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-9699-2272"
+      },
+      {
+        "name": "Emery, Nathan J.",
+        "affiliation": "Botanic Gardens of Sydney, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-3385-1675"
+      },
+      {
+        "name": "Enright, Neal",
+        "affiliation": "School of Environmental and Conservation Sciences, Murdoch University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-2979-4505"
+      },
+      {
         "name": "Esperon-Rodriguez, Manuel",
-        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-3649-2134"
       },
       {
-        "name": "Evans, John R.",
-        "affiliation": "The Australian National University",
+        "name": "Evans, John",
+        "affiliation": "The Australian National University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-1379-3532"
       },
       {
-        "name": "Everingham, Susan E.",
-        "affiliation": "University of New South Wales",
+        "name": "Everingham, Susan",
+        "affiliation": "Evolution & Ecology Research Centre, School of Biological, Earth, and Environmental Sciences, UNSW Sydney, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-4780-2700"
+      },
+      {
+        "name": "Eyles, Kathryn",
+        "affiliation": "Australian Seed Bank Partnership, Australia",
+        "type": "DataCollector"
       },
       {
         "name": "Fahey, Chris",
@@ -540,25 +975,43 @@
       },
       {
         "name": "Falster, Daniel",
-        "affiliation": "University of New South Wales",
+        "affiliation": "Evolution & Ecology Research Centre, School of Biological, Earth, and Environmental Sciences, UNSW Sydney, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-9814-092X"
       },
       {
+        "name": "Fan, Baoli",
+        "affiliation": "College of Life Science, Northwest Normal University, Lanzhou, China",
+        "type": "DataCollector",
+        "orcid": "0000-0003-0918-4152"
+      },
+      {
         "name": "Farrell, Claire",
-        "affiliation": "University of Melbourne",
+        "affiliation": "University of Melbourne, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-5822-7529"
       },
       {
+        "name": "Fernando, Denise R.",
+        "affiliation": "School of Botany, University of Melbourne, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-0565-0534"
+      },
+      {
+        "name": "Finnegan, Patrick",
+        "affiliation": "University of Western Australia, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-5021-1138"
+      },
+      {
         "name": "Firn, Jennifer",
-        "affiliation": "Queensland University of Technology",
+        "affiliation": "Queensland University of Technology, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-6026-8912"
       },
       {
-        "name": "Fonseca, Carlos Roberto",
-        "affiliation": "Universidade Federal do Rio Grande do Norte, Natal, Brazil",
+        "name": "Fonseca, Carlos",
+        "affiliation": "Departamento de Ecologia, Universidade Federal do Rio Grande do Norte, Natal, Brazil",
         "type": "DataCollector",
         "orcid": "0000-0003-0292-0399"
       },
@@ -573,8 +1026,8 @@
         "type": "DataCollector"
       },
       {
-        "name": "French, Ben J.",
-        "affiliation": "University of Tasmania",
+        "name": "French, Ben",
+        "affiliation": "University of Tasmania, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-5046-4047"
       },
@@ -584,52 +1037,98 @@
         "type": "DataCollector"
       },
       {
+        "name": "Frick, Karen",
+        "affiliation": "University of Copenhagen, Denmark",
+        "type": "DataCollector",
+        "orcid": "0000-0002-5635-6693"
+      },
+      {
         "name": "Frith, Allison",
-        "affiliation": "The University of Sydney",
+        "affiliation": "The University of Sydney, Australia",
         "type": "DataCollector"
       },
       {
         "name": "Frood, Doug",
-        "affiliation": "Pathways Bushland and Environment Consultancy",
+        "affiliation": "Pathways Bushland and Environment Consultancy, Australia",
         "type": "DataCollector"
       },
       {
-        "name": "Funk, Jennifer L.",
-        "affiliation": "University of California, Davis",
+        "name": "Fryer, Roger",
+        "affiliation": "Western Australian Seed Centre, Botanic Gardens and Parks Authority, WA, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Fuchs, Anne",
+        "affiliation": "Centre for Australian National Biodiversity Research (a joint venture between Parks Australia and CSIRO), Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-5737-8803"
+      },
+      {
+        "name": "Fuller, Kate",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-9100-7635"
+      },
+      {
+        "name": "Funk, Jennifer",
+        "affiliation": "Department of Plant Sciences, University of California, Davis, USA",
         "type": "DataCollector",
         "orcid": "0000-0002-1916-5513"
       },
       {
+        "name": "Gagnon, Yann",
+        "affiliation": "Royal Tasmanian Botanical Gardens, Australia",
+        "type": "DataCollector"
+      },
+      {
         "name": "Gallagher, Rachael",
-        "affiliation": "Macquarie University",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-4680-8115"
       },
       {
         "name": "Gardiner, Ronald",
-        "affiliation": "The University of Queensland",
+        "affiliation": "The University of Queensland, Australia",
         "type": "DataCollector"
       },
       {
-        "name": "Geange, Sonya R.",
-        "affiliation": "The Australian National University",
+        "name": "Geange, Sonya",
+        "affiliation": "The Australian National University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-5344-7234"
       },
       {
         "name": "Ghannoum, Oula",
-        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-1341-0741"
       },
       {
         "name": "Gill, Malcolm",
-        "affiliation": "The Australian National University",
+        "affiliation": "The Australian National University, Australia",
         "type": "DataCollector"
       },
       {
-        "name": "Gleason, Sean M.",
-        "affiliation": "USDA-ARS, WMSRU",
+        "name": "Gille, Clément",
+        "affiliation": "University of Western Australia, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-3890-0402"
+      },
+      {
+        "name": "Gilpin, Amy-Marie",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-3143-5678"
+      },
+      {
+        "name": "Gleadow, Roslyn",
+        "affiliation": "School of Biological Sciences, Monash University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-4756-0411"
+      },
+      {
+        "name": "Gleason, Sean",
+        "affiliation": "USDA-ARS, WMSRU, USA",
         "type": "DataCollector",
         "orcid": "0000-0002-5607-4741"
       },
@@ -639,47 +1138,64 @@
         "type": "DataCollector"
       },
       {
-        "name": "Gosper, Carl R.",
-        "affiliation": "Department of Biodiversity, Conservation and Attractions, Western Australia",
+        "name": "Gosper, Carl",
+        "affiliation": "Biodiversity and Conservation Science, Department of Biodiversity, Conservation and Attractions, WA, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-0962-5117"
       },
       {
         "name": "Gray, Emma",
-        "affiliation": "Macquarie University",
+        "affiliation": "Department of Biological Sciences, Macquarie University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-5352-0398"
       },
       {
-        "name": "Groom, Philip K.",
-        "affiliation": "Curtin University",
+        "name": "Griebel, Anne",
+        "affiliation": "University of Technology Sydney, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-4476-8279"
+      },
+      {
+        "name": "Grigg, Alasdair",
+        "affiliation": "Plant Biology, Faculty of Natural and Agricultural Sciences, University of Western Australia, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Groom, Philip K",
+        "affiliation": "Curtin University, Australia",
         "type": "DataCollector"
       },
       {
         "name": "Grootemaat, Saskia",
-        "affiliation": "University of New South Wales",
-        "type": "DataCollector"
+        "affiliation": "Evolution & Ecology Research Centre, School of Biological, Earth, and Environmental Sciences, UNSW Sydney, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-5033-5912"
       },
       {
         "name": "Gross, Caroline",
-        "affiliation": "University of New England",
+        "affiliation": "University of New England, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-8014-1548"
       },
       {
+        "name": "Groves, Richard",
+        "affiliation": "Division of Plant Industry, CSIRO",
+        "type": "DataCollector"
+      },
+      {
         "name": "Grubb, Peter",
-        "affiliation": "Cambridge University",
+        "affiliation": "Cambridge University, United Kingdom",
         "type": "DataCollector"
       },
       {
         "name": "Guerin, Greg",
-        "affiliation": "The University of Adelaide",
+        "affiliation": "School of Biological Sciences, The University of Adelaide, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-2104-6695"
       },
       {
         "name": "Guilherme Pereira, Caio",
-        "affiliation": "Massachusetts Institute of Technology",
+        "affiliation": "Department of Civil and Environmental Engineering, Massachusetts Institute of Technology, USA",
         "type": "DataCollector",
         "orcid": "0000-0003-3288-8553"
       },
@@ -690,13 +1206,13 @@
       },
       {
         "name": "Guja, Lydia",
-        "affiliation": "Centre for Australian National Biodiversity Research",
+        "affiliation": "Centre for Australian National Biodiversity Research (a joint venture between Parks Australia and CSIRO), Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-5945-438X"
       },
       {
-        "name": "Hahs, Amy K.",
-        "affiliation": "The University of Melbourne",
+        "name": "Hahs, Amy",
+        "affiliation": "School of Ecosystem and Forest Sciences, University of Melbourne, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-0163-6732"
       },
@@ -706,15 +1222,43 @@
         "type": "DataCollector"
       },
       {
+        "name": "Hallam, N. D.",
+        "affiliation": "Electron Microscope Laboratory, Botany School, University of Melbourne, Australia",
+        "type": "DataCollector"
+      },
+      {
         "name": "Hallet, Monique",
         "affiliation": "University of Adelaide",
         "type": "DataCollector"
       },
       {
+        "name": "Halliwell, Ben",
+        "affiliation": "University of Tasmania, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-2033-4799"
+      },
+      {
+        "name": "Hanley, Mick",
+        "affiliation": "Curtin University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-3966-8919"
+      },
+      {
         "name": "Harrison, Matthew Tom",
-        "affiliation": "University of Tasmania",
+        "affiliation": "Tasmanian Institute of Agriculture, University of Tasmania, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-7425-452X"
+      },
+      {
+        "name": "Hartill, Gabrielle",
+        "affiliation": "University of Tasmania, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-2903-9844"
+      },
+      {
+        "name": "Harvey, Judith",
+        "affiliation": "Biodiversity and Conservation Science, Department of Biodiversity, Conservation and Attractions, WA, Australia",
+        "type": "DataCollector"
       },
       {
         "name": "Haslehurst, Tammy",
@@ -727,37 +1271,66 @@
         "type": "DataCollector"
       },
       {
-        "name": "Hayes, Patrick E.",
-        "affiliation": "University of Western Australia",
+        "name": "Hayes, Patrick",
+        "affiliation": "University of Western Australia, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-7554-4588"
       },
       {
+        "name": "He, Tianhua",
+        "affiliation": "Curtin University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-0924-3637"
+      },
+      {
         "name": "Henery, Martin",
-        "affiliation": "Parks Australia, Department of Agriculture, Water and the Environment",
+        "affiliation": "Parks Australia, Department of Agriculture, Water and the Environment, Australia",
         "type": "DataCollector"
       },
       {
+        "name": "Henry, Robert",
+        "affiliation": "Queensland Alliance for Agriculture and Food Innovation, The University of Queensland, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-4060-0292"
+      },
+      {
         "name": "Herbohn, John",
-        "affiliation": "The University of Queensland",
+        "affiliation": "School of Agriculture and Food Science, The University of Queensland, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-5701-4882"
       },
       {
         "name": "Hochuli, Dieter",
-        "affiliation": "The University of Sydney",
+        "affiliation": "School of Life and Environmental Sciences, The University of Sydney, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-6673-4475"
       },
       {
         "name": "Hocking, Peter",
-        "affiliation": "Murdoch University",
+        "affiliation": "Murdoch University, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Hopper, Stephen D.",
+        "affiliation": "Western Australian Wildlife Research Centre, Department of Conservation and Land Management, WA, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-0364-2856"
+      },
+      {
+        "name": "Houston, T. F.",
+        "affiliation": "Department of Terrestrial Invertebrates, Western Australian Museum, Australia",
         "type": "DataCollector"
       },
       {
         "name": "Howell, Jocelyn",
-        "affiliation": "Berowa NSW",
+        "affiliation": "Berowa NSW, Australia",
         "type": "DataCollector"
+      },
+      {
+        "name": "Hoyle, Gemma",
+        "affiliation": "National Seed Bank, Australian National Botanic Gardens, Parks Australia, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-5532-1157"
       },
       {
         "name": "Hu, Jing",
@@ -766,7 +1339,7 @@
       },
       {
         "name": "Huang, Guomin",
-        "affiliation": "Nanchang Institute of Technology",
+        "affiliation": "Nanchang Institute of Technology, Nanchang, China",
         "type": "DataCollector",
         "orcid": "0000-0002-7597-9386"
       },
@@ -777,19 +1350,30 @@
       },
       {
         "name": "Hughes, Lesley",
-        "affiliation": "Macquarie University",
+        "affiliation": "Department of Biological Sciences, Macquarie University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-0313-9780"
       },
       {
         "name": "Huisman, John",
-        "affiliation": "Department of Biodiversity, Conservation and Attractions, Western Australia",
+        "affiliation": "Western Australian Herbarium, Biodiversity and Conservation Science, Department of Biodiversity, Conservation and Attractions, Western Australia, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-5255-8423"
       },
       {
+        "name": "Hunter, John",
+        "affiliation": "School of Environmental and Rural Sciences, University of New England, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-5112-0465"
+      },
+      {
+        "name": "Hutton, B.J.",
+        "affiliation": "Kings Park and Botanic Garden, WA, Australia",
+        "type": "DataCollector"
+      },
+      {
         "name": "Ilic, Jugoslav",
-        "affiliation": "University of Melbourne",
+        "affiliation": "University of Melbourne, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-5692-5596"
       },
@@ -799,21 +1383,49 @@
         "type": "DataCollector"
       },
       {
+        "name": "Jacob, Vinod",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-6627-5993"
+      },
+      {
         "name": "Jagdish, Ashika",
-        "affiliation": "University of New South Wales",
+        "affiliation": "Evolution & Ecology Research Centre, School of Biological, Earth, and Environmental Sciences, UNSW Sydney, Australia",
         "type": "DataCollector"
       },
       {
         "name": "Jin, Daniel",
-        "affiliation": "The University of Sydney",
+        "affiliation": "School of Life and Environmental Sciences, The University of Sydney, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-7492-9830"
       },
       {
+        "name": "Johnson, Colin T.",
+        "affiliation": "Botany Department, University of the Western Cape, South Africa",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Johnson, Karen A.",
+        "affiliation": "School of Geography and Environmental Studies, University of Tasmania, Australia",
+        "type": "DataCollector",
+        "orcid": "0009-0003-3289-2365"
+      },
+      {
+        "name": "Johnson, Scott",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-8388-8345"
+      },
+      {
         "name": "Jordan, Gregory",
-        "affiliation": "University of Tasmania",
+        "affiliation": "University of Tasmania, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-6033-2766"
+      },
+      {
+        "name": "Judd, Terry S.",
+        "affiliation": "School of Botany, University of Melbourne, Australia",
+        "type": "DataCollector"
       },
       {
         "name": "Jurado, Enrique",
@@ -823,12 +1435,12 @@
       },
       {
         "name": "Kanowski, John",
-        "affiliation": "Australian Wildlife Conservancy",
+        "affiliation": "Australian Wildlife Conservancy, Australia",
         "type": "DataCollector"
       },
       {
         "name": "Kasel, Sabine",
-        "affiliation": "University of Melbourne",
+        "affiliation": "University of Melbourne, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-8188-1089"
       },
@@ -840,24 +1452,48 @@
       },
       {
         "name": "Keighery, Greg",
-        "affiliation": "Department of Biodiversity, Conservation and Attractions, WA",
-        "type": "DataCollector"
+        "affiliation": "Department of Biodiversity, Conservation and Attractions, WA, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-5226-0363"
       },
       {
         "name": "Kellermann, Jürgen",
-        "affiliation": "State Herbarium of South Australia",
+        "affiliation": "State Herbarium of South Australia, Botanic Gardens and State Herbarium, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-9124-9802"
       },
       {
         "name": "Kenny, Belinda",
-        "affiliation": "NSW Rural Fire Service",
+        "affiliation": "NSW Rural Fire Service, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Keppel, Gunnar",
+        "affiliation": "Adelaide University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-7092-6149"
+      },
+      {
+        "name": "Khot, Rohan",
+        "affiliation": "University of Melbourne, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Kingston, R. S. T.",
+        "affiliation": "Division of Forest Products, CSIRO, Australia",
         "type": "DataCollector"
       },
       {
         "name": "Kirkpatrick, James",
-        "affiliation": "University of Tasmania",
-        "type": "DataCollector"
+        "affiliation": "University of Tasmania, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-2763-2692"
+      },
+      {
+        "name": "Klazenga, Niels",
+        "affiliation": "Royal Botanic Gardens Victoria, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-2224-6821"
       },
       {
         "name": "Knox, Kirsten",
@@ -865,19 +1501,26 @@
         "type": "DataCollector"
       },
       {
-        "name": "Kohout, Michele",
-        "affiliation": "Department of Environment, Land, Water and Planning, Victoria",
-        "type": "DataCollector"
+        "name": "Kocacinar, Ferit",
+        "affiliation": "Kahramanmaras Sütcü Imam University, Turkey",
+        "type": "DataCollector",
+        "orcid": "0000-0003-0890-6117"
       },
       {
-        "name": "Kooyman, Robert M.",
-        "affiliation": "Macquarie University",
+        "name": "Kohout, Michele",
+        "affiliation": "Department of Environment, Land, Water and Planning, Victoria, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-6739-505X"
+      },
+      {
+        "name": "Kooyman, Robert",
+        "affiliation": "Department of Biological Sciences, Macquarie University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-1985-9547"
       },
       {
-        "name": "Kotowska, Martyna M.",
-        "affiliation": "University of Goettingen",
+        "name": "Kotowska, Martyna",
+        "affiliation": "Department of Plant Ecology and Ecosystems Research, University of Goettingen, Germany",
         "type": "DataCollector",
         "orcid": "0000-0002-2283-5979"
       },
@@ -893,25 +1536,42 @@
         "orcid": "0000-0002-5010-5797"
       },
       {
-        "name": "Kuo, John",
-        "affiliation": "University of Western Australia",
+        "name": "Krix, Daniel",
+        "affiliation": "University of Technology Sydney, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-0733-1254"
+      },
+      {
+        "name": "Kubiak, P. J.",
+        "affiliation": null,
         "type": "DataCollector"
       },
       {
+        "name": "Kuo, John",
+        "affiliation": "University of Western Australia, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Ladd, Phillip",
+        "affiliation": "Murdoch University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-7730-9685"
+      },
+      {
         "name": "Lai, Hao Ran",
-        "affiliation": "University of Canterbury",
+        "affiliation": "University of Canterbury, New Zealand",
         "type": "DataCollector",
         "orcid": "0000-0001-6871-0146"
       },
       {
         "name": "Laliberté, Etienne",
-        "affiliation": "Université de Montréal",
+        "affiliation": "Institut de recherche en biologie végétale, Université de Montréal, Canada",
         "type": "DataCollector",
         "orcid": "0000-0002-3167-2622"
       },
       {
         "name": "Lambers, Hans",
-        "affiliation": "University of Western Australia",
+        "affiliation": "University of Western Australia, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-4118-2272"
       },
@@ -922,8 +1582,8 @@
         "orcid": "0000-0003-2515-7904"
       },
       {
-        "name": "Lamont, Byron B.",
-        "affiliation": "Curtin University",
+        "name": "Lamont, Byron",
+        "affiliation": "Curtin University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-9279-7149"
       },
@@ -934,24 +1594,25 @@
       },
       {
         "name": "Lanfear, Robert",
-        "affiliation": "Australian National University",
+        "affiliation": "Ecology and Evolution, Research School of Biology, The Australian National University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-1140-2596"
       },
       {
         "name": "Laughlin, Daniel C.",
-        "affiliation": "University of Wyoming",
+        "affiliation": "Department of Botany, University of Wyoming, USA",
         "type": "DataCollector",
         "orcid": "0000-0002-9651-5732"
       },
       {
         "name": "Laugier-Kitchener, Bree-Anne",
-        "affiliation": "Macquarie University",
-        "type": "DataCollector"
+        "affiliation": "Department of Biological Sciences, Macquarie University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-5347-1055"
       },
       {
         "name": "Laurance, Susan",
-        "affiliation": "James Cook University",
+        "affiliation": "James Cook University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-2831-2933"
       },
@@ -968,7 +1629,7 @@
       },
       {
         "name": "Lawson, James",
-        "affiliation": "NSW Department of Primary Industries",
+        "affiliation": "NSW Department of Primary Industries, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-7983-4443"
       },
@@ -978,54 +1639,111 @@
         "type": "DataCollector"
       },
       {
-        "name": "Lehmann, Caroline E. R.",
-        "affiliation": "Royal Botanic Garden Edinburgh",
+        "name": "Lehmann, Caroline",
+        "affiliation": "Royal Botanic Garden Edinburgh, Edinburgh, United Kingdom",
         "type": "DataCollector",
         "orcid": "0000-0002-6825-124X"
       },
       {
+        "name": "Lei, Zhangying",
+        "affiliation": "Key Laboratory of Oasis Eco-agriculture, Xinjiang Production and Construction Corps, Shihezi University, Shihezi, China",
+        "type": "DataCollector",
+        "orcid": "0009-0003-3583-5382"
+      },
+      {
         "name": "Leigh, Andrea",
-        "affiliation": "University of Technology Sydney",
+        "affiliation": "University of Technology Sydney, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-3568-2606"
       },
       {
-        "name": "Leishman, Michelle R.",
-        "affiliation": "Macquarie University",
+        "name": "Leishman, Michelle",
+        "affiliation": "Department of Biological Sciences, Macquarie University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-4830-5797"
       },
       {
+        "name": "Leitch, Emrys",
+        "affiliation": "School of Biological Sciences, The University of Adelaide, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-3857-5697"
+      },
+      {
         "name": "Lenz, Tanja",
-        "affiliation": "Macquarie University",
+        "affiliation": "Department of Biological Sciences, Macquarie University, Australia",
         "type": "DataCollector"
       },
       {
         "name": "Lepschi, Brendan",
-        "affiliation": "Centre for Australian National Biodiversity Research",
+        "affiliation": "Centre for Australian National Biodiversity Research (a joint venture between Parks Australia and CSIRO), Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-3281-2973"
       },
       {
-        "name": "Lewis, James D.",
-        "affiliation": "Fordham University",
+        "name": "Lequerica-Tamara, Manuel",
+        "affiliation": "School of Life and Environmental Sciences, The University of Sydney, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-1044-3820"
+      },
+      {
+        "name": "Lestrange, Catherine",
+        "affiliation": "University of Technology Sydney, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Lewis, James",
+        "affiliation": "Fordham University, New York City, NY, USA",
         "type": "DataCollector",
         "orcid": "0000-0002-7347-9513"
       },
       {
+        "name": "Li, Haifeng",
+        "affiliation": "Department of Agricultural Science, University of Tasmania, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Li, Ximeng",
+        "affiliation": "College of Life and Environmental Science, Minzu University of China, Beijing, China",
+        "type": "DataCollector",
+        "orcid": "0000-0002-7816-5441"
+      },
+      {
+        "name": "Li, Xin'e",
+        "affiliation": "School of Natural Sciences, Macquarie University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-6958-6252"
+      },
+      {
+        "name": "Lieurance, Paige",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-5444-2777"
+      },
+      {
         "name": "Lim, Felix",
-        "affiliation": "University of Melbourne",
+        "affiliation": "University of Melbourne, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-1227-460X"
       },
       {
         "name": "Lindsay, Liz",
-        "affiliation": null,
+        "affiliation": "Department of Biological Sciences, Macquarie University, Australia",
         "type": "DataCollector"
       },
       {
+        "name": "Liu, Ben",
+        "affiliation": "George Brown Darwin Botanic Gardens, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Liu, Shu Tong",
+        "affiliation": "University of Western Australia, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-5346-1711"
+      },
+      {
         "name": "Liu, Udayangani",
-        "affiliation": "Royal Botanic Gardens, Kew",
+        "affiliation": "Royal Botanic Gardens, Kew, United Kingdom",
         "type": "DataCollector",
         "orcid": "0000-0002-6192-1319"
       },
@@ -1036,14 +1754,27 @@
       },
       {
         "name": "López Martinez, Andrea",
-        "affiliation": "Universidad Nacional Autónoma de México",
-        "type": "DataCollector"
+        "affiliation": "Universidad Nacional Autónoma de México, Mexico",
+        "type": "DataCollector",
+        "orcid": "0000-0002-2027-9753"
+      },
+      {
+        "name": "Lopresti, Laura",
+        "affiliation": "Australian Tropical Herbarium, James Cook University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-9016-744X"
       },
       {
         "name": "Lord, Janice",
-        "affiliation": "University of Otago",
+        "affiliation": "University of Otago, Dunedin, New Zealand",
         "type": "DataCollector",
         "orcid": "0000-0001-8314-0428"
+      },
+      {
+        "name": "Lu-Irving, Pat",
+        "affiliation": "National Herbarium of New South Wales, Royal Botanic Gardens and Domain Trust Sydney",
+        "type": "DataCollector",
+        "orcid": "0000-0003-1116-9402"
       },
       {
         "name": "Ludwig, Christiane",
@@ -1052,15 +1783,21 @@
       },
       {
         "name": "Lunt, Ian",
-        "affiliation": "Charles Sturt University",
+        "affiliation": "Charles Sturt University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-2059-899X"
       },
       {
-        "name": "Lusk, Christopher H.",
-        "affiliation": "University of Waikato",
+        "name": "Lusk, Christopher",
+        "affiliation": "Environmental Research Institute, University of Waikato, New Zealand",
         "type": "DataCollector",
         "orcid": "0000-0002-9037-7957"
+      },
+      {
+        "name": "Macinnis-Ng, Cate",
+        "affiliation": "University of Auckland, New Zealand",
+        "type": "DataCollector",
+        "orcid": "0000-0003-3935-9814"
       },
       {
         "name": "Maconochie, Mary",
@@ -1068,26 +1805,14 @@
         "type": "DataCollector"
       },
       {
-        "name": "Macinnis-Ng, Cate",
-        "affiliation": "University of Auckland",
-        "type": "DataCollector",
-        "orcid": "0000-0003-3935-9814"
-      },
-      {
-        "name": "McPherson, Hannah",
-        "affiliation": "Royal Botanic Gardens and Domain Trust, Sydney",
-        "type": "DataCollector",
-        "orcid": "0000-0003-0254-4573"
-      },
-      {
         "name": "Magallón, Susana",
-        "affiliation": "Universidad Nacional Autónoma de México",
+        "affiliation": "Universidad Nacional Autónoma de México, Mexico",
         "type": "DataCollector",
         "orcid": "0000-0002-6838-7497"
       },
       {
         "name": "Manea, Anthony",
-        "affiliation": "Macquarie University",
+        "affiliation": "Department of Biological Sciences, Macquarie University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-0956-4529"
       },
@@ -1097,36 +1822,55 @@
         "type": "DataCollector"
       },
       {
+        "name": "Martín-Forés, Irene",
+        "affiliation": "School of Biological Sciences, The University of Adelaide, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-3627-0347"
+      },
+      {
         "name": "Maslin, Bruce",
-        "affiliation": "Macquarie University",
-        "type": "DataCollector"
+        "affiliation": "Department of Biological Sciences, Macquarie University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-3039-0973"
       },
       {
         "name": "Mason, Riah",
-        "affiliation": "The University of Queensland",
+        "affiliation": "The University of Queensland, Australia",
         "type": "DataCollector"
       },
       {
+        "name": "Mata, Luis",
+        "affiliation": "School of Ecosystem and Forest Sciences, University of Melbourne, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-4142-8666"
+      },
+      {
         "name": "Mayfield, Margaret",
-        "affiliation": "The University of Queensland",
+        "affiliation": "School of Biological Sciences, The University of Queensland, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-5101-6542"
       },
       {
         "name": "Mazanec, Richard",
-        "affiliation": "Biodiversity and Conservation Science, Department of Biodiversity, Conservation and Attractions, WA",
-        "type": "DataCollector"
+        "affiliation": "Biodiversity and Conservation Science, Department of Biodiversity, Conservation and Attractions, WA, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-4332-887X"
       },
       {
-        "name": "McC Overton, Jacob",
-        "affiliation": "Manaaki Whenua – Landcare Research, Lincoln, New Zealand",
-        "type": "DataCollector"
-      },
-      {
-        "name": "McCarthy, James K.",
-        "affiliation": "Manaaki Whenua – Landcare Research, Lincoln, New Zealand",
+        "name": "McCarthy, James",
+        "affiliation": "Manaaki Whenua - Landcare Research, New Zealand",
         "type": "DataCollector",
         "orcid": "0000-0003-3060-1678"
+      },
+      {
+        "name": "McCausland, Jack",
+        "affiliation": "School of Biological Sciences, Monash University, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "McClenahan, Kate",
+        "affiliation": null,
+        "type": "DataCollector"
       },
       {
         "name": "McFarlane, Elissa",
@@ -1134,43 +1878,112 @@
         "type": "DataCollector"
       },
       {
+        "name": "McNeice, William",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-8459-7304"
+      },
+      {
+        "name": "McPherson, Hannah",
+        "affiliation": "National Herbarium of New South Wales, Australian Institute of Botanical Science, Royal Botanic Gardens and Domain Trust, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-0254-4573"
+      },
+      {
+        "name": "McQuillan, Maximilian",
+        "affiliation": "The University of Adelaide, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-3670-8935"
+      },
+      {
         "name": "Meers, Trevor",
         "affiliation": "Cumberland Ecology, Australia",
         "type": "DataCollector"
       },
       {
+        "name": "Merritt, David",
+        "affiliation": "Curtin University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-3250-6861"
+      },
+      {
+        "name": "Mesaglio, Thomas",
+        "affiliation": "Evolution & Ecology Research Centre, School of Biological, Earth, and Environmental Sciences, UNSW Sydney, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-1096-6066"
+      },
+      {
+        "name": "Messina, Andre",
+        "affiliation": "Royal Botanic Gardens Victoria, Australia",
+        "type": "DataCollector"
+      },
+      {
         "name": "Metcalfe, Daniel",
-        "affiliation": "CSIRO Land and Water",
+        "affiliation": "CSIRO Land and Water, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-6853-7072"
       },
       {
         "name": "Milberg, Per",
-        "affiliation": "Linkoping University",
+        "affiliation": "Linkoping University, Sweden",
         "type": "DataCollector",
         "orcid": "0000-0001-6128-1051"
       },
       {
+        "name": "Miller, Rebecca",
+        "affiliation": "Royal Botanic Gardens Victoria, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-2785-0024"
+      },
+      {
+        "name": "Mills, Charlotte",
+        "affiliation": "AirSeed Technologies, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-5823-4924"
+      },
+      {
+        "name": "Minchinton, Todd E.",
+        "affiliation": "Centre for Sustainable Ecosystem Solutions, School of Earth, Atmospheric and Life Sciences, University of Wollongong, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Mitchell, Patrick J.",
+        "affiliation": "CSIRO Land and Water, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-5016-7031"
+      },
+      {
+        "name": "Mitchell-Williams, James",
+        "affiliation": "School of Environmental and Rural Sciences, University of New England, Australia",
+        "type": "DataCollector"
+      },
+      {
         "name": "Mokany, Karel",
-        "affiliation": "CSIRO Land and Water",
+        "affiliation": "CSIRO Land and Water, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-4199-3697"
       },
       {
-        "name": "Moles, Angela T.",
-        "affiliation": "University of New South Wales",
+        "name": "Moles, Angela",
+        "affiliation": "Evolution & Ecology Research Centre, School of Biological, Earth, and Environmental Sciences, UNSW Sydney, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-2041-7762"
       },
       {
+        "name": "Monks, Leonie",
+        "affiliation": "Biodiversity and Conservation Science, Department of Biodiversity, Conservation and Attractions, WA, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-9170-7738"
+      },
+      {
         "name": "Moore, Ben D.",
-        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-6995-4721"
       },
       {
         "name": "Moore, Nicholas",
-        "affiliation": "La Trobe University",
+        "affiliation": "La Trobe University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-9087-7580"
       },
@@ -1180,36 +1993,82 @@
         "type": "DataCollector"
       },
       {
-        "name": "Morgan, John W.",
-        "affiliation": "La Trobe University",
+        "name": "Morgan, John",
+        "affiliation": "La Trobe University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-2003-5983"
+      },
+      {
+        "name": "Morgan, Rhys",
+        "affiliation": "School of Biological Sciences, The University of Adelaide, Australia",
         "type": "DataCollector"
       },
       {
         "name": "Morris, William",
-        "affiliation": "University of Melbourne",
+        "affiliation": "University of Melbourne, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-8686-4154"
       },
       {
+        "name": "Mott, J.J.",
+        "affiliation": "Division of Tropical Crops and Pastures, CSIRO, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Mucina, Ladislav",
+        "affiliation": "Murdoch University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-0317-8886"
+      },
+      {
         "name": "Muir, Annette",
-        "affiliation": "Department of Environment, Land, Water and Planning, Victoria",
+        "affiliation": "Department of Environment, Land, Water and Planning, Victoria, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-9383-6613"
       },
       {
         "name": "Munroe, Samantha",
-        "affiliation": "The University of Adelaide",
+        "affiliation": "Terrestrial Ecosystem Research Network, School of Biological Sciences, The University of Adelaide, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-7827-1028"
       },
       {
+        "name": "Murray, Brad",
+        "affiliation": "University of Technology Sydney, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-4734-5976"
+      },
+      {
+        "name": "Myers, Bronwyn",
+        "affiliation": "Charles Darwin University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-2309-0945"
+      },
+      {
         "name": "Myerscough, Peter",
-        "affiliation": "The University of Sydney",
+        "affiliation": "School of Life and Environmental Sciences, The University of Sydney, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Myrans, Harry",
+        "affiliation": "School of Biological Sciences, Monash University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-2690-6188"
+      },
+      {
+        "name": "Nano, Catherine",
+        "affiliation": "Flora and Fauna Division, Department of Environment, Parks and Water Security, Northern Territory Government, Alice Springs, NT, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-1556-8307"
+      },
+      {
+        "name": "Neal, Will",
+        "affiliation": "University of Melbourne, Australia",
         "type": "DataCollector"
       },
       {
         "name": "Nelson, Des",
-        "affiliation": "CSIRO",
+        "affiliation": "CSIRO, Australia",
         "type": "DataCollector"
       },
       {
@@ -1219,34 +2078,53 @@
       },
       {
         "name": "Nicholson, Áine",
-        "affiliation": "University of Tasmania",
+        "affiliation": "University of Tasmania, Australia",
         "type": "DataCollector"
       },
       {
         "name": "Nicolle, Dean",
         "affiliation": "Currency Creek Arboretum, Australia",
-        "type": "DataCollector"
+        "type": "DataCollector",
+        "orcid": "0009-0005-7463-836X"
       },
       {
-        "name": "Nicotra, Adrienne B.",
-        "affiliation": "The Australian National University",
+        "name": "Nicotra, Adrienne",
+        "affiliation": "The Australian National University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-6578-369X"
       },
       {
         "name": "Niinemets, Ülo",
-        "affiliation": "Estonian University of Life Sciences",
+        "affiliation": "Estonian University of Life Sciences, Estonia",
         "type": "DataCollector",
         "orcid": "0000-0002-3078-2192"
       },
       {
+        "name": "Nolan, Rachael",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-9277-5142"
+      },
+      {
         "name": "North, Tom",
-        "affiliation": "Centre for Australian National Biodiversity Research",
+        "affiliation": "Centre for Australian National Biodiversity Research (a joint venture between Parks Australia and CSIRO), Australia",
         "type": "DataCollector"
       },
       {
+        "name": "Norton, Sally",
+        "affiliation": "Australian Grains Genebank, Agriculture Victoria, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-2452-7275"
+      },
+      {
+        "name": "O'Grady, Anthony",
+        "affiliation": "CSIRO Land and Water, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-3558-5200"
+      },
+      {
         "name": "O'Reilly-Nugent, Andrew",
-        "affiliation": "University of Canberra",
+        "affiliation": "Institute for Applied Ecology, University of Canberra, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-2071-6279"
       },
@@ -1258,9 +2136,21 @@
       },
       {
         "name": "Oberle, Brad",
-        "affiliation": "New College of Florida",
+        "affiliation": "Division of Natural Sciences, New College of Florida, USA",
         "type": "DataCollector",
         "orcid": "0000-0002-4227-3352"
+      },
+      {
+        "name": "Offord, Catherine A.",
+        "affiliation": "Australian PlantBank, Australian Institute of Botanical Science, Australian Botanic Garden Mount Annan, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-9553-6590"
+      },
+      {
+        "name": "Ohlsen, Daniel",
+        "affiliation": "Royal Botanic Gardens Victoria, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-8030-7349"
       },
       {
         "name": "Olsen, Mike",
@@ -1269,13 +2159,13 @@
       },
       {
         "name": "Onoda, Yusuke",
-        "affiliation": "Kyoto University",
+        "affiliation": "Graduate School of Agriculture, Kyoto University, Japan",
         "type": "DataCollector",
         "orcid": "0000-0001-6245-2342"
       },
       {
-        "name": "Ooi, Mark K. J.",
-        "affiliation": "University of New South Wales",
+        "name": "Ooi, Mark",
+        "affiliation": "Centre for Ecosystem Science, School of Biological, Earth, and Environmental Sciences, UNSW Sydney, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-3046-0417"
       },
@@ -1286,13 +2176,41 @@
       },
       {
         "name": "Osborne, Colin P.",
-        "affiliation": "University of Sheffield",
+        "affiliation": "University of Sheffield, Department of Animal and Plant Sciences, United Kingdom",
         "type": "DataCollector",
         "orcid": "0000-0002-7423-3718"
       },
       {
+        "name": "Osmolovsky, Inna",
+        "affiliation": "Evolution & Ecology Research Centre, School of Biological, Earth, and Environmental Sciences, UNSW Sydney, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-7547-6482"
+      },
+      {
+        "name": "Ottaviani, Gianluigi",
+        "affiliation": "Centro de Investigaciones sobre Desertificación (CIDE, CSIC-UV-GV), Spain",
+        "type": "DataCollector",
+        "orcid": "0000-0003-3027-4638"
+      },
+      {
+        "name": "Overton, Jacob McC.",
+        "affiliation": null,
+        "type": "DataCollector"
+      },
+      {
         "name": "Paczkowska, Grazyna",
-        "affiliation": "Western Australian Herbarium, Department of Biodiversity, Conservation and Attractions, Western Australia",
+        "affiliation": "Western Australian Herbarium, Keiran McNamara Conservation Science Centre, Department of Biodiversity, Conservation and Attractions, Western Australia, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Paroissien, Ruby",
+        "affiliation": "Australian PlantBank, Australian Institute of Botanical Science, Australian Botanic Garden Mount Annan, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-6673-6414"
+      },
+      {
+        "name": "Pate, John",
+        "affiliation": "School of Plant Biology, University of Western Australia, Australia",
         "type": "DataCollector"
       },
       {
@@ -1302,9 +2220,15 @@
       },
       {
         "name": "Pekin, Burak",
-        "affiliation": "Istanbul Technical University",
+        "affiliation": "Istanbul Technical University, Eurasia Institute of Earth Sciences, Istanbul, Turkey",
         "type": "DataCollector",
         "orcid": "0000-0002-4797-6962"
+      },
+      {
+        "name": "Perez-Martinez, Laura Victoria",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-0869-0857"
       },
       {
         "name": "Perry, George",
@@ -1313,22 +2237,45 @@
         "orcid": "0000-0001-9672-9135"
       },
       {
+        "name": "Pfautsch, Sebastian",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-4390-4195"
+      },
+      {
         "name": "Phillips, Aaron",
         "affiliation": "Macquarie University",
         "type": "DataCollector",
         "orcid": "0000-0002-1351-0291"
       },
       {
+        "name": "Phillips, Ryan",
+        "affiliation": "Department of Ecological, Plant and Animal Sciences, La Trobe University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-3777-9260"
+      },
+      {
         "name": "Pickering, Catherine",
-        "affiliation": "Griffith University",
+        "affiliation": "School of Environment and Science, Griffith University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-3731-5407"
       },
       {
         "name": "Pickup, Melinda",
-        "affiliation": "Greening Australia",
+        "affiliation": "Greening Australia, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-6118-0541"
+      },
+      {
+        "name": "Pinkard, Elizabeth",
+        "affiliation": "CSIRO Ecosystem Sciences and Sustainable Agriculture Flagship",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Pirralho, Marília",
+        "affiliation": "Universidade Federal de Itajubá, Itajuba, Brazil",
+        "type": "DataCollector",
+        "orcid": "0000-0003-3748-0186"
       },
       {
         "name": "Pollitt, Loren",
@@ -1336,8 +2283,8 @@
         "type": "DataCollector"
       },
       {
-        "name": "Pollock, Laura J.",
-        "affiliation": "McGill University",
+        "name": "Pollock, Laura",
+        "affiliation": "Department of Biology, McGill University, Montréal, Canada",
         "type": "DataCollector",
         "orcid": "0000-0002-6004-4027"
       },
@@ -1348,50 +2295,73 @@
       },
       {
         "name": "Poot, Pieter",
-        "affiliation": "University of Western Australia",
+        "affiliation": "University of Western Australia, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-7721-0696"
       },
       {
+        "name": "Popic, Tony J.",
+        "affiliation": "School of Biological Sciences, The University of Sydney, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-2500-9725"
+      },
+      {
+        "name": "Portelli, Antoinette",
+        "affiliation": "University of Melbourne, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-3876-5530"
+      },
+      {
         "name": "Possingham, Hugh",
-        "affiliation": "The University of Queensland",
+        "affiliation": "The University of Queensland, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-7755-996X"
       },
       {
         "name": "Powell, Jeff R.",
-        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-1091-2452"
       },
       {
         "name": "Power, Sally A.",
-        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-2723-8671"
       },
       {
+        "name": "Prendergast, Kit",
+        "affiliation": "Western Sydney University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-1164-6099"
+      },
+      {
         "name": "Prentice, Iain Colin",
-        "affiliation": "Imperial College, London",
+        "affiliation": "Imperial College, London, United Kingdom",
         "type": "DataCollector",
         "orcid": "0000-0002-1296-6764"
       },
       {
         "name": "Price, Aina",
-        "affiliation": "University of Tasmania",
+        "affiliation": "University of Tasmania, Australia",
         "type": "DataCollector"
       },
       {
         "name": "Prior, Lynda",
-        "affiliation": "University of Tasmania",
+        "affiliation": "University of Tasmania, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-5511-2320"
       },
       {
-        "name": "Prober, Suzanne M.",
+        "name": "Prober, Suzanne",
         "affiliation": "CSIRO Land and Water, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-6518-239X"
+      },
+      {
+        "name": "Purdie, Rosemary",
+        "affiliation": null,
+        "type": "DataCollector"
       },
       {
         "name": "Pyne, Thomas",
@@ -1399,31 +2369,54 @@
         "type": "DataCollector"
       },
       {
+        "name": "Rabeau, Lucile",
+        "affiliation": null,
+        "type": "DataCollector"
+      },
+      {
+        "name": "Radford-Smith, Julian",
+        "affiliation": "School of Biological Sciences, The University of Queensland, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-6949-9469"
+      },
+      {
+        "name": "Ranathunge, Kosala",
+        "affiliation": "University of Western Australia, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-2826-9936"
+      },
+      {
         "name": "Read, Jennifer",
-        "affiliation": "Monash University",
+        "affiliation": "School of Biological Sciences, Monash University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-4727-3482"
       },
       {
         "name": "Reynolds, Victoria",
-        "affiliation": "The University of Queensland",
+        "affiliation": "School of Biological Sciences, The University of Queensland, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-6071-9303"
       },
       {
         "name": "Rice, Barbara",
-        "affiliation": "Macquarie University",
+        "affiliation": "Department of Biological Sciences, Macquarie University, Australia",
         "type": "DataCollector"
       },
       {
-        "name": "Richards, Anna E.",
+        "name": "Richards, Anna",
         "affiliation": "CSIRO Land and Water, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-2934-5497"
       },
       {
+        "name": "Richards, Jeannine",
+        "affiliation": "Nelson Institute for Environmental Studies, University of Wisconsin-Madison, Madison, WI, USA",
+        "type": "DataCollector",
+        "orcid": "0000-0002-1736-2126"
+      },
+      {
         "name": "Richardson, Ben",
-        "affiliation": "Western Australian Herbarium, Department of Biodiversity, Conservation and Attractions, Western Australia",
+        "affiliation": "Western Australian Herbarium, Department of Biodiversity, Conservation and Attractions, Western Australia, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-6108-0572"
       },
@@ -1434,37 +2427,61 @@
         "orcid": "0000-0002-0124-1645"
       },
       {
+        "name": "Ritchie, Alison",
+        "affiliation": "University of Western Australia, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-9253-459X"
+      },
+      {
         "name": "Roberts, Bryan",
-        "affiliation": null,
+        "affiliation": "Department of Environment, Land, Water and Planning, Victoria, Australia",
         "type": "DataCollector"
       },
       {
-        "name": "Roderick, Michael L.",
-        "affiliation": "The Australian National University",
+        "name": "Robinson, Alastair",
+        "affiliation": "Royal Botanic Gardens Victoria, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-8581-2718"
+      },
+      {
+        "name": "Roderick, Michael",
+        "affiliation": "The Australian National University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-3630-7739"
       },
       {
         "name": "Rosell, Julieta A.",
-        "affiliation": "Universidad Nacional Autónoma de México",
+        "affiliation": "Laboratorio Nacional de Ciencias de la Sostenibilidad, Instituto de Ecología, Universidad Nacional Autónoma de México, Ciudad de México, Mexico",
         "type": "DataCollector",
         "orcid": "0000-0001-5741-8027"
       },
       {
         "name": "Rossetto, Maurizio",
-        "affiliation": "National Herbarium of New South Wales, Royal Botanic Gardens and Domain Trust, Sydney",
+        "affiliation": "National Herbarium of New South Wales, Australian Institute of Botanical Science, Royal Botanic Gardens and Domain Trust, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-4878-9114"
       },
       {
+        "name": "Rumman, Rizwana",
+        "affiliation": "WaterNSW, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-8094-5631"
+      },
+      {
+        "name": "Russell-Smith, Jeremy",
+        "affiliation": "Research Institute of Environment and Livelihoods, Charles Darwin University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-1489-2866"
+      },
+      {
         "name": "Rye, Barbara",
-        "affiliation": "Western Australian Herbarium, Department of Biodiversity, Conservation and Attractions, Western Australia",
+        "affiliation": "Western Australian Herbarium, Department of Biodiversity, Conservation and Attractions, Western Australia, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-1254-5940"
       },
       {
         "name": "Rymer, Paul D.",
-        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-0988-4351"
       },
@@ -1475,37 +2492,54 @@
         "orcid": "0000-0002-0509-4873"
       },
       {
-        "name": "Sams, Michael A.",
-        "affiliation": "The University of Queensland",
+        "name": "Sams, Michael",
+        "affiliation": "School of Biological Sciences, The University of Queensland, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-3311-4891"
       },
       {
         "name": "Sanson, Gordon",
-        "affiliation": "Monash University",
+        "affiliation": "School of Biological Sciences, Monash University, Australia",
         "type": "DataCollector"
       },
       {
+        "name": "Santini, Nadia S.",
+        "affiliation": "Instituto de Ecología, Universidad Nacional Autónoma de México",
+        "type": "DataCollector",
+        "orcid": "0000-0002-8319-8862"
+      },
+      {
+        "name": "Saunders, Manu",
+        "affiliation": "School of Environmental and Rural Sciences, University of New England, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-0645-8277"
+      },
+      {
         "name": "Sauquet, Hervé",
-        "affiliation": "National Herbarium of New South Wales, Royal Botanic Gardens and Domain Trust, Sydney",
+        "affiliation": "National Herbarium of New South Wales, Australian Institute of Botanical Science, Royal Botanic Gardens and Domain Trust, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-8305-3236"
       },
       {
         "name": "Schmidt, Susanne",
-        "affiliation": "The University of Queensland",
+        "affiliation": "School of Agriculture and Food Science, The University of Queensland, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-8369-1238"
       },
       {
-        "name": "Schöenenberger, Jürg",
-        "affiliation": "University of Vienna",
+        "name": "Schmitz, Nele",
+        "affiliation": "Thünen Institut, Germany",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Schönenberger, Jürg",
+        "affiliation": "Department of Botany and Biodiversity Research, University of Vienna, Austria",
         "type": "DataCollector",
         "orcid": "0000-0001-6791-2731"
       },
       {
         "name": "Schulze, Ernst-Detlef",
-        "affiliation": "Max-Planck Institute for Biogeochemistry",
+        "affiliation": "Max-Planck Institute for Biogeochemistry, Germany",
         "type": "DataCollector",
         "orcid": "0000-0001-6188-9219"
       },
@@ -1526,10 +2560,27 @@
         "type": "DataCollector"
       },
       {
+        "name": "Searson, Matthew J.",
+        "affiliation": "Centre for Horticulture and Plant Sciences, Western Sydney University, Australia",
+        "type": "DataCollector"
+      },
+      {
         "name": "Sendall, Kerrie",
-        "affiliation": "Rider University",
+        "affiliation": "Rider University, Lawrence Township, NJ, USA",
         "type": "DataCollector",
         "orcid": "0000-0001-6175-0954"
+      },
+      {
+        "name": "Setterfield, Samantha",
+        "affiliation": "University of Western Australia, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-7470-4997"
+      },
+      {
+        "name": "Sevenello, Manuel",
+        "affiliation": "Biodiversity and Conservation Science, Department of Biodiversity, Conservation and Attractions, WA, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-6356-1129"
       },
       {
         "name": "Shapcott, Alison",
@@ -1542,31 +2593,76 @@
         "type": "DataCollector"
       },
       {
+        "name": "Shedley, Erica Frances",
+        "affiliation": "Winnijup Wildflowers Consultancy, Australia",
+        "type": "DataCollector"
+      },
+      {
         "name": "Shoo, Luke",
         "affiliation": "The University of Queensland",
         "type": "DataCollector"
       },
       {
-        "name": "Sinclair, Steve",
-        "affiliation": "Department of Environment, Land, Water and Planning, Victoria",
+        "name": "Simpson, Bradley",
+        "affiliation": "Clinical & Health Sciences, University of South Australia, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-6356-962X"
+      },
+      {
+        "name": "Simpson, Kimberley",
+        "affiliation": "Plants, Photosynthesis and Soil, School of Biosciences, University of Sheffield, Sheffield, UK",
+        "type": "DataCollector",
+        "orcid": "0000-0001-6673-227X"
+      },
+      {
+        "name": "Simpson-Southward, Harriet",
+        "affiliation": "Centre for Environmental Risk Management of Bushfires, Centre for Sustainable Ecosystem Solutions, University of Wollongong, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-7376-9599"
+      },
+      {
+        "name": "Sims, Leon",
+        "affiliation": "University of Technology Sydney, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Sinclair, Steven",
+        "affiliation": "Department of Environment, Land, Water and Planning, Victoria, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-4282-1021"
       },
       {
-        "name": "Sjostrom, Anne",
+        "name": "Singh Ramesh, Arun",
+        "affiliation": "College of Science and Engineering, James Cook University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-9143-5514"
+      },
+      {
+        "name": "Sjöström, Anne",
         "affiliation": null,
         "type": "DataCollector"
       },
       {
         "name": "Smith, Benjamin",
-        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-6987-5337"
       },
       {
-        "name": "Smith, Renee",
-        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University",
+        "name": "Smith, Jerry",
+        "affiliation": "Botanic Gardens and State Herbarium, SA, Australia",
         "type": "DataCollector"
+      },
+      {
+        "name": "Smith, Renee",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Smith-Martin, Chris",
+        "affiliation": "Department of Ecology, Evolution and Environmental Biology, Columbia University, New York, New York, USA",
+        "type": "DataCollector",
+        "orcid": "0000-0002-6557-1432"
       },
       {
         "name": "Soliveres, Santiago",
@@ -1575,43 +2671,82 @@
         "orcid": "0000-0001-9661-7192"
       },
       {
+        "name": "Sommerville, Karen D.",
+        "affiliation": "Australian PlantBank, Australian Institute of Botanical Science, Australian Botanic Garden Mount Annan, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-9843-6616"
+      },
+      {
         "name": "Soper, Fiona",
-        "affiliation": "McGill University",
+        "affiliation": "McGill University, Canada",
         "type": "DataCollector",
         "orcid": "0000-0002-9910-9377"
       },
       {
         "name": "Sparrow, Ben",
-        "affiliation": "The University of Adelaide",
+        "affiliation": "Terrestrial Ecosystem Research Network, School of Biological Sciences, The University of Adelaide, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-2566-1895"
       },
       {
         "name": "Spooner, Amanda",
-        "affiliation": "Western Australian Herbarium, Department of Biodiversity, Conservation and Attractions, Western Australia",
+        "affiliation": "Western Australian Herbarium, Keiran McNamara Conservation Science Centre, Department of Biodiversity, Conservation and Attractions, Western Australia, Australia",
         "type": "DataCollector"
       },
       {
-        "name": "Standish, Rachel J.",
-        "affiliation": "Murdoch University",
+        "name": "Stajsic, Val",
+        "affiliation": "Royal Botanic Gardens Victoria, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Standish, Rachel",
+        "affiliation": "Environmental and Conservation Sciences, Murdoch University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-8118-1904"
       },
       {
-        "name": "Staples, Timothy L.",
-        "affiliation": "The University of Queensland",
+        "name": "Staples, Timothy",
+        "affiliation": "School of Biological Sciences, The University of Queensland, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-8550-2661"
       },
       {
-        "name": "Stephens, Ruby",
-        "affiliation": "Macquarie University",
+        "name": "Steart, David",
+        "affiliation": "Bernard Price Institute of Palaeontology, University of the Witwatersrand, South Africa",
         "type": "DataCollector"
       },
       {
+        "name": "Stephens, Ruby",
+        "affiliation": "School of Natural Sciences, Macquarie University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-3767-2690"
+      },
+      {
+        "name": "Stevens, Jason C.",
+        "affiliation": "Kings Park Science, Botanic Gardens and Parks Authority, WA, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-5821-9206"
+      },
+      {
         "name": "Stewart, George",
-        "affiliation": "The University of Queensland",
+        "affiliation": "The University of Queensland, Australia",
         "type": "DataCollector"
+      },
+      {
+        "name": "Stolper, Rebecca",
+        "affiliation": "Evolution & Ecology Research Centre, School of Biological, Earth, and Environmental Sciences, UNSW Sydney, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Stray, Matthew",
+        "affiliation": "Western Australian Seed Centre, Botanic Gardens and Parks Authority, WA, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Stuart, Stephanie",
+        "affiliation": "NSW Department of Planning Industry and Environment, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-1645-8775"
       },
       {
         "name": "Suda, Jan",
@@ -1620,8 +2755,19 @@
         "orcid": "0000-0001-8964-9153"
       },
       {
+        "name": "Sumner, Emma",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-0918-9167"
+      },
+      {
+        "name": "Sweedman, Luke",
+        "affiliation": "Western Australian Seed Centre, Botanic Gardens and Parks Authority, WA, Australia",
+        "type": "DataCollector"
+      },
+      {
         "name": "Szota, Christopher",
-        "affiliation": "University of Melbourne",
+        "affiliation": "University of Melbourne, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-8837-591X"
       },
@@ -1632,152 +2778,245 @@
       },
       {
         "name": "Taseski, Guy",
-        "affiliation": "University of New South Wales",
-        "type": "DataCollector"
+        "affiliation": "Evolution & Ecology Research Centre, School of Biological, Earth, and Environmental Sciences, UNSW Sydney, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-2243-3408"
       },
       {
         "name": "Tasker, Elizabeth",
-        "affiliation": "NSW Department of Planning Industry and Environment",
+        "affiliation": "Science and Insights Division, NSW Department of Climate Change, Energy, the Environment and Water, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-2607-7183"
+      },
+      {
+        "name": "Taylor, Anne",
+        "affiliation": "Western Australian Wildlife Research Centre, Department of Conservation and Land Management, WA, Australia",
         "type": "DataCollector"
       },
       {
         "name": "Taylor, Daniel",
-        "affiliation": "University of Technology Sydney",
+        "affiliation": "University of Technology Sydney, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Tennakoon, Kushan",
+        "affiliation": "Department of Botany, University of Peradeniya, Sri Lanka",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Tetu, Sasha",
+        "affiliation": "School of Natural Sciences, Macquarie University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-8943-3499"
+      },
+      {
+        "name": "Teys, Maddison",
+        "affiliation": "University of Wollongong, Australia",
         "type": "DataCollector"
       },
       {
         "name": "Thomas, Freya",
-        "affiliation": "University of Melbourne",
+        "affiliation": "University of Melbourne, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-9926-6295"
       },
       {
         "name": "Thompson, Ian",
-        "affiliation": "University of Melbourne",
+        "affiliation": "University of Melbourne, Australia",
         "type": "DataCollector"
       },
       {
-        "name": "Tissue, David T.",
-        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University",
+        "name": "Tissue, David",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-8497-2047"
       },
       {
         "name": "Tjoelker, Mark G.",
-        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-4607-5238"
       },
       {
-        "name": "Tng, David Yue Phin",
-        "affiliation": "Centre for Rainforest Studies, School for Field Studies, Yungaburra, Queensland",
+        "name": "Tng, David Yue Phin Jeremiah-Seok",
+        "affiliation": "Centre for Rainforest Studies, School for Field Studies, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-5135-0922"
       },
       {
         "name": "Toelken, Hellmut R.",
-        "affiliation": "State Herbarium of South Australia",
+        "affiliation": "State Herbarium of South Australia, Australia",
         "type": "DataCollector"
       },
       {
+        "name": "Togashi, Henrique",
+        "affiliation": "Department of Biological Sciences, Macquarie University, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Tolsma, Arn",
+        "affiliation": "Arthur Rylah Institute, Department of Environment, Land, Water and Planning, Victoria, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-4528-2673"
+      },
+      {
         "name": "Tomlinson, Kyle",
-        "affiliation": "Xishuangbanna Tropical Botanic Garden",
+        "affiliation": "Xishuangbanna Tropical Botanic Garden, China",
         "type": "DataCollector",
         "orcid": "0000-0003-3039-6766"
       },
       {
         "name": "Trudgen, Malcolm",
-        "affiliation": "Western Australian Herbarium, Department of Biodiversity, Conservation and Attractions, Western Australia",
+        "affiliation": "Western Australian Herbarium, Keiran McNamara Conservation Science Centre, Department of Biodiversity, Conservation and Attractions, Western Australia, Australia",
         "type": "DataCollector"
       },
       {
+        "name": "Tsakalos, James",
+        "affiliation": "School of Biosciences and Veterinary Medicine, Plant Diversity and Ecosystems Management Unit, University of Camerino, Camerino, MC, Italy",
+        "type": "DataCollector",
+        "orcid": "0000-0001-5067-196X"
+      },
+      {
+        "name": "Tsujii, Yuki",
+        "affiliation": "Department of Biological Sciences, Macquarie University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-3646-8142"
+      },
+      {
         "name": "Turner, Neil C.",
-        "affiliation": "University of Western Australia",
+        "affiliation": "University of Western Australia, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-2982-0411"
       },
       {
         "name": "van der Merwe, Marlien",
-        "affiliation": "Research Centre for Ecosystem Resilience, Royal Botanic Gardens and Domain Trust, Sydney",
+        "affiliation": "Research Centre for Ecosystem Resilience, Australian Institute of Botanical Science, Royal Botanic Gardens and Domain Trust, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-1307-5143"
       },
       {
+        "name": "van der Moezel, Paul",
+        "affiliation": "PGV Environmental",
+        "type": "DataCollector"
+      },
+      {
         "name": "van Langevelde, Frank",
-        "affiliation": "Wageningen University",
+        "affiliation": "Wildlife Ecology & Conservation Group, Wageningen University, The Netherlands",
         "type": "DataCollector",
         "orcid": "0000-0001-8870-0797"
       },
       {
-        "name": "Veneklaas, Erik J.",
-        "affiliation": "University of Western Australia",
+        "name": "Veneklaas, Erik",
+        "affiliation": "University of Western Australia, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-7030-4056"
       },
       {
         "name": "Venn, Susanna",
-        "affiliation": "Deakin University",
+        "affiliation": "Centre for Integrative Ecology, School of Life and Environmental Sciences, Deakin University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-7433-0120"
       },
       {
         "name": "Vesk, Peter",
-        "affiliation": "University of Melbourne",
+        "affiliation": "University of Melbourne, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-2008-7062"
       },
       {
         "name": "Vlasveld, Carolyn",
-        "affiliation": "Monash University",
+        "affiliation": "School of Biological Sciences, Monash University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-6445-7067"
       },
       {
-        "name": "Vorontsova, Maria S.",
-        "affiliation": "Royal Botanic Gardens, Kew",
+        "name": "Vorontsova, Maria",
+        "affiliation": "Royal Botanic Gardens, Kew, United Kingdom",
         "type": "DataCollector",
         "orcid": "0000-0003-0899-1120"
       },
       {
-        "name": "Warren, Charles A.",
-        "affiliation": "The University of Sydney",
+        "name": "Walsh, Neville",
+        "affiliation": "Royal Botanic Gardens Victoria, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-4671-1425"
+      },
+      {
+        "name": "Wardell-Johnson, Grant",
+        "affiliation": "Curtin University, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-6751-9224"
+      },
+      {
+        "name": "Wardle, Glenda",
+        "affiliation": "School of Life and Environmental Sciences, The University of Sydney, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-0189-1899"
+      },
+      {
+        "name": "Warren, Charles",
+        "affiliation": "School of Life and Environmental Sciences, The University of Sydney, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-0788-4713"
       },
       {
         "name": "Warwick, Nigel",
-        "affiliation": "University of New England",
+        "affiliation": "University of New England, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-7009-3183"
       },
       {
         "name": "Weerasinghe, Lasantha K.",
-        "affiliation": "University of Peradeniya",
+        "affiliation": "Faculty of Agriculture, University of Peradeniya, Sri Lanka",
         "type": "DataCollector",
         "orcid": "0000-0002-5173-8000"
       },
       {
+        "name": "Weinstein, Alyssa",
+        "affiliation": "Centre for Australian National Biodiversity Research (a joint venture between Parks Australia and CSIRO), Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-1534-6341"
+      },
+      {
         "name": "Wells, Jessie",
-        "affiliation": "The University of Queensland",
+        "affiliation": "School of Biological Sciences, The University of Queensland, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-3555-5108"
       },
       {
-        "name": "Westman, W. E.",
-        "affiliation": "The University of Queensland",
+        "name": "Wenk, Elizabeth",
+        "affiliation": "Evolution & Ecology Research Centre, School of Biological, Earth, and Environmental Sciences, UNSW Sydney, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-5640-5910"
+      },
+      {
+        "name": "Westerband, Andrea",
+        "affiliation": "University of Louisiana at Lafayette, USA",
+        "type": "DataCollector",
+        "orcid": "0000-0003-4065-9689"
+      },
+      {
+        "name": "Westman, W.E",
+        "affiliation": "The University of Queensland, Australia",
         "type": "DataCollector"
       },
       {
         "name": "Westoby, Mark",
-        "affiliation": "Macquarie University",
+        "affiliation": "Department of Biological Sciences, Macquarie University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-7690-4530"
       },
       {
         "name": "White, Matthew",
-        "affiliation": "Department of Environment, Land, Water and Planning, Victoria",
+        "affiliation": "Department of Environment, Land, Water and Planning, Victoria, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-2120-0071"
+      },
+      {
+        "name": "White, Thomas",
+        "affiliation": "School of Life and Environmental Sciences, The University of Sydney, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-3976-1734"
       },
       {
         "name": "Williams, Erica",
@@ -1785,10 +3024,15 @@
         "type": "DataCollector"
       },
       {
-        "name": "Williams, Nicholas S. G.",
-        "affiliation": "University of Melbourne",
+        "name": "Williams, Nicholas",
+        "affiliation": "University of Melbourne, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-6291-9483"
+      },
+      {
+        "name": "Williams, Paul R.",
+        "affiliation": "Vegetation Management Science, Australia",
+        "type": "DataCollector"
       },
       {
         "name": "Williams, R. J.",
@@ -1803,30 +3047,79 @@
       },
       {
         "name": "Wills, Jarrah",
-        "affiliation": "The University of Sydney",
+        "affiliation": "School of Life and Environmental Sciences, The University of Sydney, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-0235-7690"
       },
       {
-        "name": "Wilson, J. Barstow",
+        "name": "Wilson, Barbara",
+        "affiliation": "Biodiversity and Conservation Science, Department of Biodiversity, Conservation and Attractions, WA, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Wilson, J. Bastow",
         "affiliation": "Botany Department, University of Otago, Dunedin, New Zealand",
         "type": "DataCollector"
       },
       {
-        "name": "Wilson, Peter G.",
-        "affiliation": "National Herbarium of NSW and Royal Botanic Gardens and Domain Trust",
+        "name": "Wilson, Peter",
+        "affiliation": "National Herbarium of New South Wales, Royal Botanic Gardens and Domain Trust, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-8581-318X"
       },
       {
-        "name": "Wright, Ian J.",
-        "affiliation": "Macquarie University",
+        "name": "Windecker, Saras",
+        "affiliation": "University of Melbourne, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0002-4870-8353"
+      },
+      {
+        "name": "Wirthensohn, Michelle",
+        "affiliation": "Department of Horticulture, Viticulture and Oenology, Waite Agricultural Research Institute, The University of Adelaide, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0003-1174-6580"
+      },
+      {
+        "name": "Witkowski, E. T. F.",
+        "affiliation": "University of the Witwatersrand, South Africa",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Wood, James",
+        "affiliation": "Tasmanian Seed Conservation Centre, Royal Tasmanian Botanical Gardens, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Wood, Sam",
+        "affiliation": "University of Tasmania, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Wooller, Susan",
+        "affiliation": "Murdoch University, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Wright, Ian",
+        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
         "type": "DataCollector",
         "orcid": "0000-0001-8338-9143"
       },
       {
+        "name": "Xirocostas, Zoe",
+        "affiliation": "School of Life Sciences, University of Technology Sydney, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-7103-5153"
+      },
+      {
+        "name": "Yang, Sophie",
+        "affiliation": "Evolution & Ecology Research Centre, School of Biological, Earth, and Environmental Sciences, UNSW Sydney, Australia",
+        "type": "DataCollector",
+        "orcid": "0000-0001-7328-345X"
+      },
+      {
         "name": "Yates, Colin",
-        "affiliation": "Department of Biodiversity, Conservation and Attractions, Western Australia",
+        "affiliation": "Biodiversity and Conservation Science, Department of Biodiversity, Conservation and Attractions, WA, Australia",
         "type": "DataCollector",
         "orcid": "0000-0003-2286-8700"
       },
@@ -1837,122 +3130,44 @@
         "orcid": "0000-0001-7964-923X"
       },
       {
-        "name": "Zanne, Amy E.",
-        "affiliation": "University of Miami, Coral Gables",
+        "name": "Yunusa, Isa",
+        "affiliation": "University of Technology Sydney, Australia",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Zanne, Amy",
+        "affiliation": "Department of Biology, University of Miami, USA",
         "type": "DataCollector",
         "orcid": "0000-0001-6379-9452"
       },
       {
         "name": "Zemunik, Graham",
-        "affiliation": "University of Western Australia",
+        "affiliation": "University of Western Australia, Australia",
         "type": "DataCollector",
         "orcid": "0000-0002-6064-345X"
       },
       {
+        "name": "Zeppel, Melanie",
+        "affiliation": "Natural Capital & Carbon Analytics",
+        "type": "DataCollector",
+        "orcid": "0000-0002-5510-0936"
+      },
+      {
         "name": "Ziemińska, Kasia",
-        "affiliation": "Université de Montpellier",
+        "affiliation": "AMAP (Botanique et Modélisation de l'Architecture des Plantes et des Végétations), Université de Montpellier, CIRAD, CNRS, INRA, IRD, Montpellier, France",
         "type": "DataCollector",
         "orcid": "0000-0001-7750-4758"
       },
       {
-        "name": "Nolan, Rachael",
-        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
+        "name": "Zolfaghar, Sepideh",
+        "affiliation": "University of Technology Sydney, Australia",
         "type": "DataCollector",
-        "orcid": "0000-0001-9277-5142"
+        "orcid": "0000-0003-0960-9560"
       },
       {
-        "name": "Boer, Matthias M.",
-        "affiliation": "Hawkesbury Institute for the Environment, Western Sydney University, Australia",
-        "type": "DataCollector",
-        "orcid": "0000-0001-6362-4572"
-      },
-      {
-        "name": "Robinson, Alistair",
-        "affiliation": "Royal Botanic Gardens Victoria",
-        "type": "DataCollector",
-        "orcid": "0000-0001-8581-2718"
-      },
-      {
-        "name": "Welsh, Neville",
-        "affiliation": "Royal Botanic Gardens Victoria",
-        "type": "DataCollector",
-        "orcid": "0000-0003-4671-1425"
-      },
-      {
-        "name": "Messina, Andre",
-        "affiliation": "Royal Botanic Gardens Victoria",
-        "type": "DataCollector"
-      },
-      {
-        "name": "Stajsic, Val",
-        "affiliation": "Royal Botanic Gardens Victoria",
-        "type": "DataCollector"
-      },
-      {
-        "name": "Ohlsen, Daniel",
-        "affiliation": "Royal Botanic Gardens Victoria",
-        "type": "DataCollector",
-        "orcid": "0000-0002-8030-7349"
-      },
-      {
-        "name": "Klazenga, Niels",
-        "affiliation": "Royal Botanic Gardens Victoria",
-        "type": "DataCollector",
-        "orcid": "0000-0003-2224-6821"
-      },
-      {
-        "name": "Coleman, David",
-        "affiliation": "Evolution & Ecology Research Centre, UNSW Sydney, Australia",
-        "type": "DataCollector",
-        "orcid": "0000-0002-1773-6597"
-      },
-      {
-        "name": "Coleman, David",
-        "affiliation": "Evolution & Ecology Research Centre, UNSW Sydney, Australia",
-        "type": "ProjectMember",
-        "orcid": "0000-0002-1773-6597"
-      },
-      {
-        "name": "Dun, Lily",
-        "affiliation": "Evolution & Ecology Research Centre, UNSW Sydney, Australia",
-        "type": "ProjectMember",
-        "orcid": "0000-0002-0712-5143"
-      },
-      {
-        "name": "Yang, Sophie",
-        "affiliation": "Evolution & Ecology Research Centre, UNSW Sydney, Australia",
-        "type": "ProjectMember",
-        "orcid": "0000-0001-7328-345X"
-      },
-      {
-        "name": "Barrett, Russell",
-        "affiliation": "National Herbarium of New South Wales, Royal Botanic Gardens and Domain Trust Sydney",
-        "type": "ProjectMember",
-        "orcid": "0000-0003-0360-8321"
-      },
-      {
-        "name": "Lu-Irving, Pat",
-        "affiliation": "National Herbarium of New South Wales, Royal Botanic Gardens and Domain Trust Sydney",
-        "type": "DataCollector",
-        "orcid": "0000-0003-1116-9402"
-      },
-      {
-        "name": "Sommerville, Karen",
-        "affiliation": "National Herbarium of New South Wales, Royal Botanic Gardens and Domain Trust Sydney",
-        "type": "DataCollector",
-        "orcid": "0000-0002-9843-6616"
-      },
-      {
-        "name": "Wenk, Elizabeth",
-        "affiliation": "Evolution & Ecology Research Centre, UNSW Sydney, Australia",
-        "type": "DataManager",
-        "orcid": "0000-0001-5640-5910"
-      },
-      {
-        "name": "Falster, Daniel",
-        "affiliation": "Evolution & Ecology Research Centre, UNSW Sydney, Australia",
-        "type": "RightsHolder",
-        "orcid": "0000-0002-9814-092X"
+        "name": "AusTraits contributors",
+        "affiliation": null,
+        "type": "RightsHolder"
       }
     ],
     "keywords": [
@@ -1964,8 +3179,20 @@
       {
         "identifier": "https://github.com/traitecoevo/austraits.build/",
         "relation": "isCompiledBy",
-        "resource_type": "dataset",
+        "resource_type": "software",
         "scheme": "url"
+      },
+      {
+        "identifier": "10.1038/s41597-021-01006-6",
+        "relation": "isCitedBy",
+        "resource_type": "publication-article",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.1038/s41597-021-01006-6",
+        "relation": "isDescribedBy",
+        "resource_type": "publication-article",
+        "scheme": "doi"
       },
       {
         "identifier": "10.1101/2021.01.04.425314",
@@ -1974,46 +3201,103 @@
         "scheme": "doi"
       },
       {
-        "identifier": "10.1038/s41597-021-01006-6",
-        "relation": "isDescribedBy",
-        "resource_type": "publication-article",
-        "scheme": "doi"
-      },
-      {
-        "identifier": "10.1038/s41597-021-01006-6",
-        "relation": "isPublishedIn",
-        "resource_type": "publication-article",
-        "scheme": "doi"
-      },
-      {
-        "identifier": "https:://w3id.org/APD",
-        "relation": "isDescribedBy",
-        "resource_type": "publication-standard",
-        "scheme": "w3id"
-      },
-      {
-        "identifier": "https://github.com/traitecoevo/traits.build/",
-        "relation": "isCompiledBy",
-        "resource_type": "software",
-        "scheme": "url"
-      },
-      {
         "identifier": "10.1101/2023.06.16.545047",
         "relation": "isSupplementedBy",
         "resource_type": "publication-preprint",
         "scheme": "doi"
       },
       {
-        "identifier": "https:://w3id.org/APD",
+        "identifier": "https://w3id.org/APD",
+        "relation": "isDescribedBy",
+        "resource_type": "publication-standard",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://w3id.org/APD",
         "relation": "isCompiledBy",
         "resource_type": "dataset",
-        "scheme": "w3id"
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://github.com/traitecoevo/traits.build/releases/tag/v3.0.0",
+        "relation": "isCompiledBy",
+        "resource_type": "software",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://github.com/traitecoevo/APCalign/releases/tag/2026-11-15",
+        "relation": "isCompiledBy",
+        "resource_type": "software",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://github.com/traitecoevo/APD/releases/tag/v3.0.0",
+        "relation": "isCompiledBy",
+        "resource_type": "software",
+        "scheme": "url"
+      },
+      {
+        "identifier": "10.1038/s41597-024-03368-z",
+        "relation": "isDescribedBy",
+        "resource_type": "publication-article",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.1016/j.ecoinf.2024.102773",
+        "relation": "isDescribedBy",
+        "resource_type": "publication-article",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.1071/BT24014",
+        "relation": "references",
+        "resource_type": "publication-article",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.1071/BT23111",
+        "relation": "isDerivedFrom",
+        "resource_type": "publication-article",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "https://austraits.org",
+        "relation": "isDocumentedBy",
+        "resource_type": "other",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://austraits.org/portal",
+        "relation": "isSourceOf",
+        "resource_type": "other",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://traitecoevo.github.io/traits.build-book/",
+        "relation": "isDocumentedBy",
+        "resource_type": "publication-softwaredocumentation",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://github.com/traitecoevo/traits.build",
+        "relation": "isCompiledBy",
+        "resource_type": "software",
+        "scheme": "url"
       }
     ],
-    "version": "v7.0.0",
+    "locations": [
+      {
+        "place": "Australia"
+      }
+    ],
+    "version": "8.0.0",
     "references": [
       "Falster, Gallagher, Wenk et al (2021) AusTraits, a curated plant trait database for the Australian flora. Scientific Data 8: 254, https://doi.org/10.1038/s41597-021-01006-6",
-      "Wenk et al (2023) The AusTraits Plant Dictionary. bioRxiv, https://doi.org/10.1101/2023.06.16.545047"
+      "Wenk et al (2023) The AusTraits Plant Dictionary. bioRxiv, https://doi.org/10.1101/2023.06.16.545047",
+      "Wenk, Sauquet, Gallagher, Brownlee et al (2024) The AusTraits plant dictionary. Scientific Data 11: 537, https://doi.org/10.1038/s41597-024-03368-z",
+      "Wenk, Bal, Coleman, Gallagher et al (2024) Traits.build: A data model, workflow and R package for building harmonised ecological trait databases. Ecological Informatics 83: 102773, https://doi.org/10.1016/j.ecoinf.2024.102773",
+      "Wenk, Cornwell, Fuchs, Kar et al (2024) APCalign: an R package workflow and app for aligning and updating flora names to the Australian Plant Census. Australian Journal of Botany 72: BT24014, https://doi.org/10.1071/BT24014",
+      "Wenk, Coleman, Gallagher, Falster (2024) A near-complete dataset of plant growth form, life history, and woodiness for all Australian plants. Australian Journal of Botany 72: BT23111, https://doi.org/10.1071/BT23111"
     ],
     "language": "eng",
     "custom": {
@@ -2043,7 +3327,7 @@
         "funder": {
           "name": "Australian Research Data Commons"
         },
-        "title": "AusTraits: A national database on the traits of Australia’s complete flora",
+        "title": "AusTraits: A national database on the traits of Australia's complete flora",
         "url": "https://doi.org/10.47486/DP720"
       },
       {
@@ -2109,7 +3393,7 @@
     "relations": {
       "version": [
         {
-          "index": 13,
+          "index": 14,
           "is_last": true,
           "parent": {
             "pid_type": "recid",
@@ -2122,86 +3406,138 @@
   },
   "title": "AusTraits: a curated plant trait database for the Australian flora",
   "links": {
-    "self": "https://zenodo.org/api/records/15718081",
-    "self_html": "https://zenodo.org/records/15718081",
-    "preview_html": "https://zenodo.org/records/15718081?preview=1",
-    "doi": "https://doi.org/10.5281/zenodo.15718081",
-    "self_doi": "https://doi.org/10.5281/zenodo.15718081",
-    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.15718081",
-    "reserve_doi": "https://zenodo.org/api/records/15718081/draft/pids/doi",
+    "self": "https://zenodo.org/api/records/24543275",
+    "self_html": "https://zenodo.org/records/24543275",
+    "preview_html": "https://zenodo.org/records/24543275?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.24543275",
+    "self_doi": "https://doi.org/10.5281/zenodo.24543275",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.24543275",
+    "reserve_doi": "https://zenodo.org/api/records/24543275/draft/pids/doi",
     "parent": "https://zenodo.org/api/records/3568417",
     "parent_html": "https://zenodo.org/records/3568417",
     "parent_doi": "https://doi.org/10.5281/zenodo.3568417",
     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.3568417",
-    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:15718081/manifest",
-    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:15718081/sequence/default",
-    "files": "https://zenodo.org/api/records/15718081/files",
-    "media_files": "https://zenodo.org/api/records/15718081/media-files",
-    "archive": "https://zenodo.org/api/records/15718081/files-archive",
-    "archive_media": "https://zenodo.org/api/records/15718081/media-files-archive",
-    "latest": "https://zenodo.org/api/records/15718081/versions/latest",
-    "latest_html": "https://zenodo.org/records/15718081/latest",
-    "versions": "https://zenodo.org/api/records/15718081/versions",
-    "draft": "https://zenodo.org/api/records/15718081/draft",
-    "access_links": "https://zenodo.org/api/records/15718081/access/links",
-    "access_grants": "https://zenodo.org/api/records/15718081/access/grants",
-    "access_users": "https://zenodo.org/api/records/15718081/access/users",
-    "access_request": "https://zenodo.org/api/records/15718081/access/request",
-    "access": "https://zenodo.org/api/records/15718081/access",
-    "communities": "https://zenodo.org/api/records/15718081/communities",
-    "communities-suggestions": "https://zenodo.org/api/records/15718081/communities-suggestions",
-    "request_deletion": "https://zenodo.org/api/records/15718081/request-deletion",
-    "file_modification": "https://zenodo.org/api/records/15718081/file-modification",
-    "quota_increase": "https://zenodo.org/api/records/15718081/quota-increase",
-    "requests": "https://zenodo.org/api/records/15718081/requests"
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:24543275/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:24543275/sequence/default",
+    "files": "https://zenodo.org/api/records/24543275/files",
+    "media_files": "https://zenodo.org/api/records/24543275/media-files",
+    "latest": "https://zenodo.org/api/records/24543275/versions/latest",
+    "latest_html": "https://zenodo.org/records/24543275/latest",
+    "versions": "https://zenodo.org/api/records/24543275/versions",
+    "draft": "https://zenodo.org/api/records/24543275/draft",
+    "access_links": "https://zenodo.org/api/records/24543275/access/links",
+    "access_grants": "https://zenodo.org/api/records/24543275/access/grants",
+    "access_users": "https://zenodo.org/api/records/24543275/access/users",
+    "access_request": "https://zenodo.org/api/records/24543275/access/request",
+    "access": "https://zenodo.org/api/records/24543275/access",
+    "communities": "https://zenodo.org/api/records/24543275/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/24543275/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/24543275/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/24543275/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/24543275/quota-increase",
+    "requests": "https://zenodo.org/api/records/24543275/requests"
   },
-  "updated": "2025-06-23T04:06:23.241588+00:00",
-  "recid": "15718081",
-  "revision": 4,
+  "updated": "2026-11-26T00:09:15.217816+00:00",
+  "recid": "24543275",
+  "revision": 6,
   "files": [
     {
-      "id": "3a0da11a-2097-47c7-8cf0-40adef99cfa6",
-      "key": "austraits-7.0.0-flattened.rds",
-      "size": 76957525,
-      "checksum": "md5:f36c2aa80ccc36526fb373499636ea97",
+      "id": "48ab4750-c60e-4583-8a34-8cd223387503",
+      "key": "austraits-8.0.0-observed-means.csv.gz",
+      "size": 20562032,
+      "checksum": "md5:93f31dd00949b876dd5890ca4b6c9436",
       "links": {
-        "self": "https://zenodo.org/api/records/15718081/files/austraits-7.0.0-flattened.rds/content"
+        "self": "https://zenodo.org/api/records/24543275/files/austraits-8.0.0-observed-means.csv.gz/content"
       }
     },
     {
-      "id": "82fd50db-801a-4e1c-89dd-6ec2cbd96ead",
-      "key": "austraits-7.0.0.zip",
-      "size": 21100078,
-      "checksum": "md5:f169a9bca41d847df4fb8c6011ee3ea8",
+      "id": "28dc7bdf-13e0-4d00-b0ba-e5bdb77422dc",
+      "key": "austraits-8.0.0-observed-means-dictionary.csv",
+      "size": 3985,
+      "checksum": "md5:f738dd5b43500518bcbf38a2fb521e6a",
       "links": {
-        "self": "https://zenodo.org/api/records/15718081/files/austraits-7.0.0.zip/content"
+        "self": "https://zenodo.org/api/records/24543275/files/austraits-8.0.0-observed-means-dictionary.csv/content"
       }
     },
     {
-      "id": "68315b8f-d011-46ca-898a-7fe7427e60da",
-      "key": "austraits-7.0.0.rds",
-      "size": 19219773,
-      "checksum": "md5:c040dada5776177a1fabaced7ac0afdb",
+      "id": "3768e2aa-5ae6-4fb5-9ee7-2f7f6e84c21e",
+      "key": "austraits-8.0.0-observed-means.rds",
+      "size": 17386090,
+      "checksum": "md5:c63111a01f45cee88553029c433b0a69",
       "links": {
-        "self": "https://zenodo.org/api/records/15718081/files/austraits-7.0.0.rds/content"
+        "self": "https://zenodo.org/api/records/24543275/files/austraits-8.0.0-observed-means.rds/content"
       }
     },
     {
-      "id": "79b0c54c-ad17-46a6-a8ba-a48e2b83c196",
-      "key": "austraits-7.0.0-flattened.parquet",
-      "size": 43531865,
-      "checksum": "md5:a0283adce2c924ffbfee89db9899316f",
+      "id": "4b8e0afc-77a1-4d53-90af-67656cf7b92a",
+      "key": "NEWS.md",
+      "size": 15763,
+      "checksum": "md5:9fde95b8f4a8e1e50c0ce83818ff9ba3",
       "links": {
-        "self": "https://zenodo.org/api/records/15718081/files/austraits-7.0.0-flattened.parquet/content"
+        "self": "https://zenodo.org/api/records/24543275/files/NEWS.md/content"
       }
     },
     {
-      "id": "5ac1b387-d063-4683-869d-9196121832c2",
+      "id": "97fa9fc1-6e7b-42d6-bee2-9327d48136ea",
+      "key": "austraits-8.0.0-observed-means.parquet",
+      "size": 19308387,
+      "checksum": "md5:597f9c53488172e603987da9e9fdecc1",
+      "links": {
+        "self": "https://zenodo.org/api/records/24543275/files/austraits-8.0.0-observed-means.parquet/content"
+      }
+    },
+    {
+      "id": "ff7698f3-0e9d-4fba-a76f-5ef28506fd1e",
+      "key": "austraits-8.0.0-flattened.parquet",
+      "size": 77491681,
+      "checksum": "md5:77de5e8d10b87daedcea85211ee303c3",
+      "links": {
+        "self": "https://zenodo.org/api/records/24543275/files/austraits-8.0.0-flattened.parquet/content"
+      }
+    },
+    {
+      "id": "e35191eb-6cc5-4ac5-93a8-4166f3da1280",
       "key": "dictionary.html",
-      "size": 1683099,
-      "checksum": "md5:1e020b12a56cc63468db18a255529d0f",
+      "size": 1810559,
+      "checksum": "md5:611b5aa29fb848f46fb343878b809e90",
       "links": {
-        "self": "https://zenodo.org/api/records/15718081/files/dictionary.html/content"
+        "self": "https://zenodo.org/api/records/24543275/files/dictionary.html/content"
+      }
+    },
+    {
+      "id": "7a503036-2252-41db-9f58-1511bffdb094",
+      "key": "austraits-8.0.0-flattened.rds",
+      "size": 112001716,
+      "checksum": "md5:58a8ad5c0ba0c63f08b80bbe2577034f",
+      "links": {
+        "self": "https://zenodo.org/api/records/24543275/files/austraits-8.0.0-flattened.rds/content"
+      }
+    },
+    {
+      "id": "893b483d-dc95-4812-95c1-acd2d06a404c",
+      "key": "README.md",
+      "size": 10481,
+      "checksum": "md5:ef42c6a7c6f50f76957d39231ca8a071",
+      "links": {
+        "self": "https://zenodo.org/api/records/24543275/files/README.md/content"
+      }
+    },
+    {
+      "id": "5899b658-72e6-4a56-9485-91b450d11fd9",
+      "key": "austraits-8.0.0.rds",
+      "size": 34188687,
+      "checksum": "md5:7fb6c4bc0500247b3b0cf17b62414020",
+      "links": {
+        "self": "https://zenodo.org/api/records/24543275/files/austraits-8.0.0.rds/content"
+      }
+    },
+    {
+      "id": "6bab56a2-79e6-4957-8952-4bb30e06d944",
+      "key": "austraits-8.0.0.zip",
+      "size": 37007809,
+      "checksum": "md5:b71c45021dd9d2400ddeaceaa99740c3",
+      "links": {
+        "self": "https://zenodo.org/api/records/24543275/files/austraits-8.0.0.zip/content"
       }
     }
   ],
@@ -2213,14 +3549,14 @@
   ],
   "status": "published",
   "stats": {
-    "downloads": 14994,
-    "unique_downloads": 13263,
-    "views": 19744,
-    "unique_views": 18096,
-    "version_downloads": 2519,
-    "version_unique_downloads": 2343,
-    "version_unique_views": 2502,
-    "version_views": 2737
+    "downloads": 17733,
+    "unique_downloads": 15765,
+    "views": 21741,
+    "unique_views": 19970,
+    "version_downloads": 310,
+    "version_unique_downloads": 281,
+    "version_unique_views": 112,
+    "version_views": 124
   },
   "state": "done",
   "submitted": true
