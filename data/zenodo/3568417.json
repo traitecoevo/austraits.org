@@ -3549,14 +3549,14 @@
   ],
   "status": "published",
   "stats": {
-    "downloads": 17733,
-    "unique_downloads": 15765,
-    "views": 21741,
-    "unique_views": 19970,
-    "version_downloads": 310,
-    "version_unique_downloads": 281,
-    "version_unique_views": 112,
-    "version_views": 124
+    "downloads": 19060,
+    "unique_downloads": 16926,
+    "views": 22399,
+    "unique_views": 20581,
+    "version_downloads": 1284,
+    "version_unique_downloads": 1120,
+    "version_unique_views": 359,
+    "version_views": 407
   },
   "state": "done",
   "submitted": true
